@@ -306,7 +306,7 @@ export default function Home() {
         </div>
 
         <footer className="text-center text-sm text-gray-400 mt-16">
-          Built with Pride in Madison by Bennett Kohlhepp | © 2025 The Pride Guide
+          Built with Pride in Madison by Bennett Kohlhepp
         </footer>
       </main>
     </>
