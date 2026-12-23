@@ -3,10 +3,10 @@
 // need:     which stripe of the flag it belongs to
 // tie:      "space"     made by and for LGBTQ+ people
 //           "owned"     LGBTQ+ owned, according to the source
-//           "welcoming" open to everyone, and welcoming
+//           "welcoming" queer friendly, but not a specifically LGBTQ+ place
 // proof:    "confirmed" we found recent evidence that it is open or active
 //           "listed"    a trusted guide lists it, but we have not confirmed it ourselves
-//           "pick"      a personal pick that still needs a source
+//           "pick"      queer friendly, vouched for by Bennett
 // checked:  the day someone last looked at the listing
 //
 // Leave out address, lat and lng if you are not sure of them. The place still
@@ -47,7 +47,7 @@ export const NEEDS: { id: Need; label: string; short: string }[] = [
 export const TIES: Record<Tie, string> = {
   space: "By and for LGBTQ+ people",
   owned: "LGBTQ+ owned",
-  welcoming: "Welcoming",
+  welcoming: "Queer friendly",
 };
 
 const D = "2026-12-22";
@@ -82,7 +82,7 @@ const OR = {
 };
 
 const DM_WHY = "On the city tourism office's list of LGBTQ+ owned and friendly businesses.";
-const PICK_WHY = "A personal pick from the first version of this guide. It still needs a source.";
+const PICK_WHY = "Not specifically an LGBTQ+ place. Bennett, who makes this guide, vouches for it as queer friendly.";
 
 const faith = (
   id: string,
@@ -188,7 +188,7 @@ export const PLACES: Place[] = [
   {
     id: "roxxy", name: "Roxxy", need: "night", kind: "Party bar", tie: "welcoming", proof: "pick",
     about: "Throwback bar with 2000s and 2010s hits and theme nights.",
-    why: "A personal pick. It isn't an LGBTQ+ bar, and we haven't found a source yet.",
+    why: PICK_WHY,
     address: "327 W Gorham St", lat: 43.07456, lng: -89.39193, phone: "608-283-1046", url: "https://www.roxxybar.com/madison-events/", checked: D,
   },
 
@@ -319,7 +319,7 @@ export const PLACES: Place[] = [
   {
     id: "communication", name: "Communication", need: "shop", kind: "Arts space", tie: "welcoming", proof: "confirmed",
     about: "All-ages, sober space for shows, open mics, knit nights and art. Masks are required inside. It moved to Commercial Avenue in 2025.",
-    why: "A personal pick for queer artists and sober nights. It still needs a source.",
+    why: PICK_WHY,
     address: "1741 Commercial Ave", lat: 43.10676, lng: -89.36205, url: "https://www.communicationmadison.com/", source: { label: "Isthmus", url: "https://isthmus.com/locations/communication/" }, checked: D,
   },
   {
