@@ -27,7 +27,7 @@ const IDEAS: { words: string; label: string; test: Test }[] = [
   { words: "trans transgender transgenero nonbinary enby", label: "trans", test: has(/\btrans\b|transgender|gender-affirming|hormone|any gender/) },
   { words: "hormones hrt hormone testosterone estrogen gender-affirming hormonas", label: "hormones", test: has(/hormone/) },
   { words: "doctor clinic health medical medico doctora clinica salud", label: "health care", test: (p) => p.need === "health" },
-  { words: "hiv sti std test tested testing prep pep vih its examen", label: "HIV and STI care", test: has(/\bhiv\b|\bsti\b|\bprep\b|safer sex/) },
+  { words: "hiv sti std test tested testing prep pep vih its examen prueba pruebas", label: "HIV and STI care", test: has(/\bhiv\b|\bsti\b|\bprep\b|safer sex/) },
   { words: "condoms condom lube condones", label: "safer sex supplies", test: has(/safer sex/) },
   { words: "therapy therapist counseling counselor terapia psicologo", label: "counseling", test: has(/counsel/) },
   { words: "teen teens youth kid kids young school joven jovenes adolescente", label: "young people", test: has(/teen|youth|young people|students, gsa/) },
@@ -51,8 +51,8 @@ const IDEAS: { words: string; label: string; test: Test }[] = [
 
 const textOf = (p: Place) => norm(`${p.name} ${p.kind} ${p.about} ${p.why} ${p.address ?? ""}`);
 
-export function search(places: Place[], q: string): { list: Place[]; labels: string[]; loose: boolean } {
-  const words = norm(q).split(/[^a-z0-9+-]+/).filter((w) => w && !SKIP.has(w));
+export function search(places: Place[], q: string, tr: (s: string) => string = (s) => s): { list: Place[]; labels: string[]; loose: boolean } {
+  const words = norm(q).replace(/\b(sin|no|without) alcohol\b/g, "sober").split(/[^a-z0-9+-]+/).filter((w) => w && !SKIP.has(w));
   if (!words.length) return { list: places, labels: [], loose: false };
   const labels: string[] = [];
   const tests: Test[] = [];
@@ -62,7 +62,7 @@ export function search(places: Place[], q: string): { list: Place[]; labels: str
       if (labels.includes(idea.label)) continue;
       labels.push(idea.label);
     }
-    tests.push((p, t) => norm(p.name).includes(w) || (idea ? idea.test(p, t) : t.includes(w)));
+    tests.push((p, t) => norm(p.name).includes(w) || (idea ? idea.test(p, t) : t.includes(w) || norm(`${tr(p.kind)} ${tr(p.about)}`).includes(w)));
   }
   const scored = places.map((p) => {
     const t = textOf(p);

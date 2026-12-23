@@ -538,6 +538,7 @@ export const PLACES: Place[] = [
 
 // Shown on the About page, so people don't go looking for places that are gone.
 export const CLOSED = [
+  { name: "Bernell's", when: "Set to close December 16, 2026", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" },
   { name: "Delta Beer Lab", when: "Closed October 25, 2026", url: "https://ourliveswisconsin.com/article/delta-beer-lab-to-close-oct-25-ending-nearly-eight-years-of-beer-and-community-building/" },
   { name: "Daisy Café & Cupcakery", when: "Closed August 26, 2024", url: "https://www.wmtv15news.com/2024/08/05/daisy-cafe-cupcakery-close-after-15-years/" },
 ];
@@ -549,8 +550,9 @@ export const directions = (p: Place) =>
     `${p.name}${p.address ? `, ${p.address}` : ""}, Madison, WI`
   )}`;
 
-export const prettyDate = (iso: string) => {
+export const prettyDate = (iso: string, es = false) => {
   const [y, m, d] = iso.split("-").map(Number);
+  if (es) return `${d} de ${["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][m - 1]} de ${y}`;
   const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   return `${months[m - 1]} ${d}, ${y}`;
 };

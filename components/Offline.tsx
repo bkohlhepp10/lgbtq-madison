@@ -1,7 +1,9 @@
+import { useT } from "../lib/i18n";
 import { useEffect, useState } from "react";
 
 // Off until someone asks for it, because it leaves a copy of the guide on the device.
 export default function Offline() {
+  const t = useT();
   const [state, setState] = useState<"no" | "off" | "busy" | "on" | "error">("no");
   useEffect(() => {
     if (!("serviceWorker" in navigator)) return;
@@ -34,13 +36,11 @@ export default function Offline() {
   return (
     <div className="banner" role="status">
       {state === "on" ? (
-        <p>This guide is saved on your device, without the map pictures. <button className="link" onClick={off}>Remove it</button></p>
+        <p>{t("This guide is saved on your device, without the map pictures.")}{" "}<button className="link" onClick={off}>{t("Remove it")}</button></p>
       ) : (
         <p>
-          {state === "error" ? "That didn't work. Check your connection. " : "Going somewhere without service? "}
-          <button className="link" disabled={state === "busy"} onClick={on}>{state === "busy" ? "Saving…" : "Save this guide for offline"}</button>
-          . It leaves a copy on this device, so skip it if someone else uses your phone.
-        </p>
+          {state === "error" ? t("That didn't work. Check your connection. ") : t("Going somewhere without service? ")}
+          <button className="link" disabled={state === "busy"} onClick={on}>{state === "busy" ? t("Saving…") : t("Save this guide for offline")}</button>{t(". It leaves a copy on this device, so skip it if someone else uses your phone.")}</p>
       )}
     </div>
   );

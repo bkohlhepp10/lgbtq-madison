@@ -53,6 +53,7 @@ export const SPOTS: Spot[] = [
   { name: "The Portal", address: "310 S Brearly St", lat: 43.08122, lng: -89.36862, spans: [[2005, 2006]], note: "Listed in the archive during these years.", about: true },
   { name: "Woof's", address: "114 King St", lat: 43.0747, lng: -89.38092, spans: [[2008, null]], note: "Still open." },
   { name: "Plan B, then Prism", address: "924 Williamson St", lat: 43.07986, lng: -89.36926, spans: [[2009, 2019]], note: "Willy Street dance club. It became Prism in 2019 and closed that year." },
+  { name: "Bernell's", address: "2513 Seiferth Rd", lat: 43.06206, lng: -89.30745, spans: [[2025, 2026]], note: "Madison's first women-centered sports bar, opened by Rita Adair in honor of her late wife." },
 ];
 
 export const EVENTS: { year: number; text: string; url: string }[] = [
@@ -66,7 +67,7 @@ export const EVENTS: { year: number; text: string; url: string }[] = [
   { year: 1996, text: "Fire destroys the Hotel Washington on February 18, taking Rod's, the New Bar and Café Palms with it.", url: "https://www.wislgbthistory.com/places/places-directory/rods" },
   { year: 2019, text: "Plan B becomes Prism, which closes the same year.", url: "https://archive.wislgbthistory.com/business/bars-wis.htm" },
   { year: 2023, text: "The Cardinal Bar comes back, six years after it closed.", url: "https://madison.com/news/local/the-cardinal-bar-reopens/article_1c41bd3a-1780-11ee-a2ea-8bbfc295d836.html" },
-  { year: 2026, text: "Delta Beer Lab closes in October. OutReach gets ready to move to Dewey Court.", url: "https://ourliveswisconsin.com/article/outreach-lgbtq-community-center-announces-move-to-williamson-marquette-neighborhood/" },
+  { year: 2026, text: "Delta Beer Lab closes in October, and Bernell's says it will close in December. OutReach gets ready to move to Dewey Court.", url: "https://ourliveswisconsin.com/article/outreach-lgbtq-community-center-announces-move-to-williamson-marquette-neighborhood/" },
 ];
 
 export const openIn = (s: Spot, y: number) => s.spans.some(([a, b]) => y >= a && y <= (b ?? LAST));

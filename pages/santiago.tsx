@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useRouter } from "next/router";
 import Layout from "../components/Layout";
 import { GROUPS, SANTIAGO } from "../data/santiago";
 
@@ -9,19 +9,14 @@ const T = {
 };
 
 export default function Santiago() {
-  const [lang, setLang] = useState<Lang>("es");
-  useEffect(() => { if (!navigator.language.toLowerCase().startsWith("es") && new URLSearchParams(location.search).get("lang") !== "es") setLang("en"); }, []);
+  const lang: Lang = useRouter().locale === "es" ? "es" : "en";
   const t = T[lang];
   return (
-    <Layout title="Santiago LGBTQ+ | The Pride Guide" description="Guía piloto LGBTQ+ de Santiago de Chile, en español e inglés.">
+    <Layout title="Santiago LGBTQ+ | The Pride Guide" description={T[lang].lead}>
       <div lang={lang}>
         <div className="band n-health"><div className="page">
           <h1>{t.h}</h1>
           <p className="lead">{t.lead}</p>
-          <div className="langs" role="group" aria-label="Idioma / Language">
-            <button lang="es" aria-pressed={lang === "es"} onClick={() => setLang("es")}>Español</button>
-            <button lang="en" aria-pressed={lang === "en"} onClick={() => setLang("en")}>English</button>
-          </div>
         </div></div>
         <div className="page">
           <p className="notice">{t.pilot}</p>

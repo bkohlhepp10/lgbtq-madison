@@ -1,3 +1,4 @@
+import { useT } from "../lib/i18n";
 import { useEffect, useRef } from "react";
 import type { CircleMarker, LayerGroup, Map as LMap } from "leaflet";
 import type { Place, Need } from "../data/places";
@@ -26,6 +27,7 @@ export default function PlaceMap({
   fit?: boolean;
   route?: boolean;
 }) {
+  const t = useT();
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<LMap | null>(null);
   const layer = useRef<LayerGroup | null>(null);
@@ -117,5 +119,5 @@ export default function PlaceMap({
     }
   }, [ids, selected, me]);
 
-  return <div ref={box} className="map" role="region" aria-label="Map of places. Every place on it is also in the list." />;
+  return <div ref={box} className="map" role="region" aria-label={t("Map of places. Every place on it is also in the list.")} />;
 }

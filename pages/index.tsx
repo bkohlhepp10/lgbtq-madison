@@ -1,3 +1,4 @@
+import { useT } from "../lib/i18n";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -15,6 +16,7 @@ const count = (n: Need) => PLACES.filter((p) => p.need === n).length;
 const milesFrom = (a: [number, number], p: Place) => miles({ lat: a[0], lng: a[1] }, p);
 
 export default function Home() {
+  const t = useT();
   const router = useRouter();
   const { saved } = useSaved();
   const [need, setNeed] = useState<Need | null>(null);
@@ -48,21 +50,21 @@ export default function Home() {
       if (onlySaved && !saved.includes(p.id)) return false;
       return true;
     });
-    const found = search(pool, q);
+    const found = search(pool, q, t);
     const list = [...found.list];
     if (me) {
       const far = (p: Place) => (p.lat == null ? Infinity : milesFrom(me, p));
       list.sort((a, b) => (far(a) === far(b) ? 0 : far(a) - far(b)));
     }
     return { shown: list, labels: found.labels, loose: found.loose };
-  }, [q, need, ours, onlySaved, saved, shared, me]);
+  }, [q, need, ours, onlySaved, saved, shared, me, t.es]);
 
   const mapped = shown.filter((p) => p.lat != null).length;
 
   const pick = (n: Need | null, jump = false) => {
     setNeed(n);
     setSelected(null);
-    window.history.replaceState(window.history.state, "", n ? `/?need=${n}` : "/");
+    window.history.replaceState(window.history.state, "", (t.es ? "/es" : "/") + (n ? `?need=${n}` : ""));
     if (jump) results.current?.scrollIntoView();
   };
 
@@ -72,22 +74,22 @@ export default function Home() {
 
   const nearMe = () => {
     if (me) { setMe(null); setMsg(""); return; }
-    if (!navigator.geolocation) { setMsg("This browser can't share a location."); return; }
-    setMsg("Finding you…");
+    if (!navigator.geolocation) { setMsg(t("This browser can't share a location.")); return; }
+    setMsg(t("Finding you…"));
     navigator.geolocation.getCurrentPosition(
-      (p) => { setMe([p.coords.latitude, p.coords.longitude]); setMsg("Sorted by distance. Your location stays on this device."); },
-      () => setMsg("Your location is off. Turn it on for this site in your browser settings, then try again."),
+      (p) => { setMe([p.coords.latitude, p.coords.longitude]); setMsg(t("Sorted by distance. Your location stays on this device.")); },
+      () => setMsg(t("Your location is off. Turn it on for this site in your browser settings, then try again.")),
       { timeout: 10000, maximumAge: 60000 }
     );
   };
 
   const share = async () => {
-    const url = `${window.location.origin}/?list=${saved.join(",")}`;
+    const url = `${window.location.origin}${t.es ? "/es" : "/"}?list=${saved.join(",")}`;
     try {
-      if (navigator.share) await navigator.share({ title: "My Pride Guide list", url });
-      else { await navigator.clipboard.writeText(url); setMsg("Link copied."); }
+      if (navigator.share) await navigator.share({ title: t("My Pride Guide list"), url });
+      else { await navigator.clipboard.writeText(url); setMsg(t("Link copied.")); }
     } catch (e) {
-      if ((e as Error).name !== "AbortError") setMsg(`Copy this link: ${url}`);
+      if ((e as Error).name !== "AbortError") setMsg(t("Copy this link: {url}", { url }));
     }
   };
 
@@ -106,58 +108,56 @@ export default function Home() {
 
   return (
     <Layout
-      title="The Pride Guide: LGBTQ+ places in Madison, Wisconsin"
-      description={`${PLACES.length} LGBTQ+ places, groups and services in Madison, on one map. Every listing says why it's here and when it was checked.`}
+      title={t("The Pride Guide: LGBTQ+ places in Madison, Wisconsin")}
+      description={t("{n} LGBTQ+ places, groups and services in Madison, on one map. Every listing says why it's here and when it was checked.", { n: PLACES.length })}
     >
       <section className="hero">
-        <h1>What do you need in queer Madison?</h1>
+        <h1>{t("What do you need in queer Madison?")}</h1>
         <ul className="flag">
           {NEEDS.map((n) => (
             <li key={n.id}>
               <button className={`stripe n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(n.id, true)}>
-                <span className="s-label">{n.label}</span>
-                <span className="s-count">{count(n.id)}<span className="sr"> places</span></span>
+                <span className="s-label">{t(n.label)}</span>
+                <span className="s-count">{count(n.id)}<span className="sr">{" "}{t("places")}</span></span>
               </button>
             </li>
           ))}
         </ul>
       </section>
 
-      <section ref={results} className="results" aria-label="Places">
+      <section ref={results} className="results" aria-label={t("Places")}>
         <div className="tools">
-          <div className="chips" role="group" aria-label="Filter by need">
-            <button className="chip" aria-pressed={!need} onClick={() => pick(null)}>All</button>
+          <div className="chips" role="group" aria-label={t("Filter by need")}>
+            <button className="chip" aria-pressed={!need} onClick={() => pick(null)}>{t("All")}</button>
             {NEEDS.map((n) => (
               <button key={n.id} className={`chip n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(need === n.id ? null : n.id)}>
-                {n.short}
+                {t(n.short)}
               </button>
             ))}
           </div>
           <div className="line">
             <label className="search">
-              <span className="sr">Search places</span>
-              <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Try “quiet and sober” or “bailar”" />
+              <span className="sr">{t("Search places")}</span>
+              <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("Try “quiet and sober” or “bailar”")} />
             </label>
-            <button className="opt" aria-pressed={ours} onClick={() => setOurs(!ours)}>LGBTQ+ run only</button>
-            <button className="opt" aria-pressed={!!me} onClick={nearMe}>Near me</button>
-            <button className="opt" aria-pressed={onlySaved} onClick={() => setOnlySaved(!onlySaved)}>Saved ({saved.length})</button>
-            <div className="views" role="group" aria-label="View">
-              <button aria-pressed={view === "list"} onClick={() => setView("list")}>List</button>
-              <button aria-pressed={view === "map"} onClick={() => setView("map")}>Map</button>
+            <button className="opt" aria-pressed={ours} onClick={() => setOurs(!ours)}>{t("LGBTQ+ run only")}</button>
+            <button className="opt" aria-pressed={!!me} onClick={nearMe}>{t("Near me")}</button>
+            <button className="opt" aria-pressed={onlySaved} onClick={() => setOnlySaved(!onlySaved)}>{t("Saved ({n})", { n: saved.length })}</button>
+            <div className="views" role="group" aria-label={t("View")}>
+              <button aria-pressed={view === "list"} onClick={() => setView("list")}>{t("List")}</button>
+              <button aria-pressed={view === "map"} onClick={() => setView("map")}>{t("Map")}</button>
             </div>
           </div>
         </div>
 
         {shared && (
-          <p className="banner">
-            Someone shared this list with you. <button className="link" onClick={clear}>See every place</button>
+          <p className="banner">{t("Someone shared this list with you.")}{" "}<button className="link" onClick={clear}>{t("See every place")}</button>
           </p>
         )}
         <p className="status" role="status">
-          {shown.length} {shown.length === 1 ? "place" : "places"}, {mapped} on the map.
-          {labels.length > 0 && ` ${loose ? "Nothing fits all of that, so here's the closest to" : "Matching"}: ${labels.join(", ")}.`} {msg}
+          {t(shown.length === 1 ? "{n} place, {m} on the map." : "{n} places, {m} on the map.", { n: shown.length, m: mapped })}{labels.length > 0 && ` ${loose ? t("Nothing fits all of that, so here's the closest to") : t("Matching")}: ${labels.map((l) => t(l)).join(", ")}.`} {msg}
         </p>
-        {onlySaved && saved.length > 0 && <button className="opt share" onClick={share}>Share my list</button>}
+        {onlySaved && saved.length > 0 && <button className="opt share" onClick={share}>{t("Share my list")}</button>}
 
         {onlySaved && <Offline />}
 
@@ -171,11 +171,10 @@ export default function Home() {
                 ))}
               </ul>
             ) : onlySaved && !saved.length ? (
-              <p className="empty">Tap Save on any place to start your list. It stays on this device.</p>
+              <p className="empty">{t("Tap Save on any place to start your list. It stays on this device.")}</p>
             ) : (
-              <p className="empty">
-                Nothing matches. <button className="link" onClick={clear}>Clear the filters</button> or{" "}
-                <Link href="/suggest">suggest a place</Link>.
+              <p className="empty">{t("Nothing matches.")}{" "}<button className="link" onClick={clear}>{t("Clear the filters")}</button>{" "}{t("or")}{" "}
+                <Link href="/suggest">{t("suggest a place")}</Link>.
               </p>
             )}
           </div>
@@ -187,7 +186,7 @@ export default function Home() {
                 <span>{current.kind}, {current.address}</span>
               </div>
             )}
-            <p className="hint">Pins are approximate. Groups and pop-ups without a fixed address are only in the list.</p>
+            <p className="hint">{t("Pins are approximate. Groups and pop-ups without a fixed address are only in the list.")}</p>
           </div>
         </div>
       </section>
