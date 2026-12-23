@@ -6,10 +6,11 @@ import Feedback from "./Feedback";
 
 const NAV = [
   { href: "/", label: "Places" },
+  { href: "/plan", label: "Plan a night" },
+  { href: "/history", label: "History" },
   { href: "/events", label: "Events" },
   { href: "/resources", label: "Resources" },
-  { href: "/coming-out", label: "Coming out" },
-  { href: "/about", label: "About" },
+  { href: "/santiago", label: "Santiago" },
 ];
 
 // Swaps this page for a neutral one, so the Back button doesn't return here.
@@ -67,7 +68,8 @@ export default function Layout({
           <p>Made in Madison by Bennett Kohlhepp.</p>
           <p>
             <Link href="/suggest">Suggest a place</Link>
-            <Link href="/about">How places are checked</Link>
+            <Link href="/coming-out">Coming out</Link>
+            <Link href="/about">About</Link>
             <a href="https://github.com/bkohlhepp10/lgbtq-madison">Code on GitHub</a>
           </p>
         </div>

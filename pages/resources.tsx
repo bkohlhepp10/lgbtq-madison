@@ -38,7 +38,7 @@ export default function Resources() {
     <Layout title="LGBTQ+ resources in Madison | The Pride Guide" description="Campus, Madison and national resources for LGBTQ+ people.">
       <div className="band n-health"><div className="page"><h1>Resources</h1></div></div>
       <div className="page">
-        <p className="lead">Need to talk to someone right now? <Link href="/help">Go to crisis lines</Link>.</p>
+        <p className="lead">Need to talk to someone right now? <Link href="/help">Go to crisis lines</Link>. Thinking about coming out? <Link href="/coming-out">Start here</Link>.</p>
         {GROUPS.map((g) => (
           <section key={g.title}>
             <h2>{g.title}</h2>
