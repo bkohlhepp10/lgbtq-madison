@@ -1,3 +1,4 @@
+import { BandArt } from "../../components/Isthmus";
 import { useT } from "../../lib/i18n";
 import Link from "next/link";
 import type { GetStaticPaths, GetStaticProps } from "next";
@@ -20,7 +21,7 @@ export default function PlacePage({ place }: { place: Place }) {
   const others = PLACES.filter((p) => p.need === place.need && p.id !== place.id && p.proof !== "pick").slice(0, 4);
   return (
     <Layout title={`${place.name} | ${t("The Pride Guide")}`} description={t(place.about)}>
-      <div className={`band n-${place.need}`}>
+      <div className={`band n-${place.need}`}><BandArt place={place} />
         <div className="page">
           <Link href={`/?need=${place.need}`}>{t(need.short)}</Link>
           <h1>{place.name}</h1>

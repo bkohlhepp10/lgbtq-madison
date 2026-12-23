@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import Layout from "../components/Layout";
@@ -14,7 +15,7 @@ export default function Help() {
   const t = useT();
   return (
     <Layout title={t("Get help now | The Pride Guide")} description={t("Crisis lines and support for LGBTQ+ people in Madison.")} feedback={false}>
-      <div className="band n-ink"><div className="page"><h1>{t("Talk to someone now")}</h1></div></div>
+      <div className="band n-ink"><BandArt /><div className="page"><h1>{t("Talk to someone now")}</h1></div></div>
       <div className="page">
         <div className="urgent">
           <a href="tel:988"><strong>{t("Call 988")}</strong><span>{t("Suicide and crisis line, free, any time")}</span></a>

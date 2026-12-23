@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
@@ -45,7 +46,7 @@ export default function Suggest() {
 
   return (
     <Layout title={t("Suggest a place | The Pride Guide")} description={t("Add a place to The Pride Guide or fix a listing.")} feedback={false}>
-      <div className="band n-food"><div className="page"><h1>{fix ? t("Fix {name}", { name: fix.name }) : memory ? t("Share a memory") : t("Suggest a place")}</h1></div></div>
+      <div className="band n-food"><BandArt /><div className="page"><h1>{fix ? t("Fix {name}", { name: fix.name }) : memory ? t("Share a memory") : t("Suggest a place")}</h1></div></div>
       <div className="page">
         {state === "done" ? (
           <div role="status">

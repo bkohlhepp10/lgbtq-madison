@@ -2,6 +2,7 @@ import { useT } from "../lib/i18n";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
+import Isthmus from "../components/Isthmus";
 import Layout from "../components/Layout";
 import PlaceMap from "../components/PlaceMap";
 import PlaceRow from "../components/PlaceRow";
@@ -14,6 +15,8 @@ import { NEEDS, Need, PLACES, Place } from "../data/places";
 const count = (n: Need) => PLACES.filter((p) => p.need === n).length;
 
 const milesFrom = (a: [number, number], p: Place) => miles({ lat: a[0], lng: a[1] }, p);
+
+const PINS = PLACES.filter((p) => p.lat != null);
 
 export default function Home() {
   const t = useT();
@@ -112,29 +115,22 @@ export default function Home() {
       description={t("{n} LGBTQ+ places, groups and services in Madison, on one map. Every listing says why it's here and when it was checked.", { n: PLACES.length })}
     >
       <section className="hero">
+        <Isthmus pins={PINS} />
         <h1>{t("What do you need in queer Madison?")}</h1>
-        <ul className="flag">
-          {NEEDS.map((n) => (
-            <li key={n.id}>
-              <button className={`stripe n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(n.id, true)}>
-                <span className="s-label">{t(n.label)}</span>
-                <span className="s-count">{count(n.id)}<span className="sr">{" "}{t("places")}</span></span>
-              </button>
-            </li>
-          ))}
-        </ul>
       </section>
+      <ul className="flag" aria-label={t("Filter by need")}>
+        {NEEDS.map((n) => (
+          <li key={n.id}>
+            <button className={`stripe n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(need === n.id ? null : n.id, need !== n.id)}>
+              <span className="s-count">{count(n.id)}<span className="sr">{" "}{t("places")}</span></span>
+              <span className="s-label">{t(n.label)}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
 
       <section ref={results} className="results" aria-label={t("Places")}>
         <div className="tools">
-          <div className="chips" role="group" aria-label={t("Filter by need")}>
-            <button className="chip" aria-pressed={!need} onClick={() => pick(null)}>{t("All")}</button>
-            {NEEDS.map((n) => (
-              <button key={n.id} className={`chip n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(need === n.id ? null : n.id)}>
-                {t(n.short)}
-              </button>
-            ))}
-          </div>
           <div className="line">
             <label className="search">
               <span className="sr">{t("Search places")}</span>
@@ -143,6 +139,7 @@ export default function Home() {
             <button className="opt" aria-pressed={ours} onClick={() => setOurs(!ours)}>{t("LGBTQ+ run only")}</button>
             <button className="opt" aria-pressed={!!me} onClick={nearMe}>{t("Near me")}</button>
             <button className="opt" aria-pressed={onlySaved} onClick={() => setOnlySaved(!onlySaved)}>{t("Saved ({n})", { n: saved.length })}</button>
+            {need && <button className="opt" onClick={() => pick(null)}>{t("See every place")}</button>}
             <div className="views" role="group" aria-label={t("View")}>
               <button aria-pressed={view === "list"} onClick={() => setView("list")}>{t("List")}</button>
               <button aria-pressed={view === "map"} onClick={() => setView("map")}>{t("Map")}</button>
@@ -183,7 +180,7 @@ export default function Home() {
             {current && (
               <div className={`peek n-${current.need}`}>
                 <strong><Link href={`/place/${current.id}`}>{current.name}</Link></strong>
-                <span>{current.kind}, {current.address}</span>
+                <span>{t(current.kind)}, {current.address}</span>
               </div>
             )}
             <p className="hint">{t("Pins are approximate. Groups and pop-ups without a fixed address are only in the list.")}</p>

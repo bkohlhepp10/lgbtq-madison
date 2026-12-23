@@ -42,32 +42,25 @@ export default function PlaceRow({
   const t = useT();
   return (
     <li id={`p-${place.id}`} className={`row n-${place.need}${selected ? " on" : ""}`}>
+      <p className="kind"><i className="dot" />{t(place.kind)}<span>{t(TIES[place.tie])}</span></p>
       <h3><Link href={`/place/${place.id}`}>{place.name}</Link></h3>
-      <p className="kind">
-        {t(place.kind)}
-        <span className={`tie t-${place.tie}`}>{t(TIES[place.tie])}</span>
-      </p>
       <p>{t(place.about)}</p>
       {place.notice && <p className="notice">{t(place.notice)}</p>}
-      <Proof place={place} />
+      {place.address && (
+        <p className="where">
+          {place.address}
+          {miles != null && `, ${miles < 0.1 ? t("less than 0.1 miles away") : t("{n} miles away", { n: miles.toFixed(1) })}`}
+        </p>
+      )}
       <div className="acts">
         <a href={directions(place)} target="_blank" rel="noopener noreferrer">
           {place.address ? t("Directions") : t("Look up on Google Maps")}
           <span className="sr">{" "}{t("for")}{" "}{place.name}</span>
         </a>
-        {place.url && (
-          <a href={place.url} target="_blank" rel="noopener noreferrer">{t("Website")}<span className="sr">{" "}{t("for")}{" "}{place.name}</span></a>
-        )}
         {place.lat != null && (
           <button onClick={() => onMap(place.id)}>{t("Show on map")}<span className="sr">: {place.name}</span></button>
         )}
         <SaveButton place={place} />
-        {place.address && (
-          <span className="where">
-            {place.address}
-            {miles != null && `, ${miles < 0.1 ? t("less than 0.1 miles away") : t("{n} miles away", { n: miles.toFixed(1) })}`}
-          </span>
-        )}
       </div>
     </li>
   );
