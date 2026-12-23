@@ -26,6 +26,7 @@ Every Monday, GitHub visits every link in the guide and opens an issue called "L
 ## Other data
 
 - `data/history.ts`: the timeline. This file is shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), because its dates and addresses come from the [Wisconsin LGBTQ History Project](https://www.wislgbthistory.com/).
+- `data/tour.ts`: the walking tour stops, in order. Same license as the timeline.
 - `data/santiago.ts`: the Santiago pilot, in Spanish and English.
 - `lib/night.ts`: moods and stops for the night planner.
 - `lib/search.ts`: the everyday words that search understands.

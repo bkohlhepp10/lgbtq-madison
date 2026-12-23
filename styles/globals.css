@@ -211,6 +211,16 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .key { color: var(--soft); font-size: 0.95rem; margin-top: 0.5rem; }
 .key i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; margin-left: 0.6rem; vertical-align: -1px; }
 .key i:first-child { margin-left: 0; }
+.tour { max-width: 40rem; }
+.tour h2 { margin: 0.1rem 0 0.2rem; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; }
+.tour .story { font-size: 1.2rem; margin: 0.9rem 0; }
+.tour .step { color: var(--soft); font-weight: 700; }
+.dots { display: flex; gap: 0.35rem; margin-bottom: 1.25rem; }
+.dots button { flex: 1; max-width: 4rem; border: 2px solid var(--line); padding: 0.35rem 0; font-weight: 700; }
+.dots button:hover { border-color: var(--ink); }
+.dots button[aria-current] { background: var(--violet); border-color: var(--violet); color: #fff; }
+.next-leg { border-top: 1px solid var(--line); margin-top: 1.25rem; padding-top: 1rem; }
+.here { background: var(--green); color: #fff; padding: 0.6rem 0.85rem; font-weight: 700; margin-top: 0.75rem; }
 .langs { display: flex; margin-top: 1.1rem; }
 .langs button { border: 2px solid #fff; padding: 0.45rem 1rem; }
 .langs button[aria-pressed="true"] { background: #fff; color: var(--ink); font-weight: 700; }

@@ -1,6 +1,6 @@
 // Only runs for people who choose "Save this guide for offline".
 const C = "pride-guide-v1";
-const PAGES = ["/", "/help", "/plan", "/history", "/santiago", "/events", "/resources", "/coming-out", "/about", "/icon.svg"];
+const PAGES = ["/", "/help", "/plan", "/history", "/tour", "/santiago", "/events", "/resources", "/coming-out", "/about", "/icon.svg"];
 
 // Saves a file only while the offline copy exists, so removing it really removes it.
 const keep = async (key, res) => { if (await caches.has(C)) (await caches.open(C)).put(key, res); };

@@ -17,12 +17,14 @@ export default function PlaceMap({
   onSelect,
   me,
   fit = false,
+  route = false,
 }: {
   places: Place[];
   selected: string | null;
   onSelect: (id: string) => void;
   me: [number, number] | null;
   fit?: boolean;
+  route?: boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<LMap | null>(null);
@@ -60,6 +62,10 @@ export default function PlaceMap({
         const { places, selected, me } = latest.current;
         layer.current!.clearLayers();
         pins.current = {};
+        // A straight dashed line shows the order of stops, not the exact streets.
+        if (route) {
+          L.polyline(places.map((p) => [p.lat!, p.lng!] as [number, number]), { color: "#12284B", weight: 3, dashArray: "4 8", interactive: false }).addTo(layer.current!);
+        }
         const seen: Record<string, number> = {};
         for (const p of places) {
           if (p.lat == null || p.lng == null) continue;
