@@ -14,13 +14,13 @@ export default function About() {
         <ul>
           <li><strong>{n("confirmed")} have recent evidence.</strong> We found a current website, calendar or news story showing the place is open or active.</li>
           <li><strong>{n("listed")} come from another guide.</strong> A local magazine, news outlet or tourism office lists them, but we haven't confirmed the details ourselves.</li>
-          <li><strong>{n("pick")} are personal picks.</strong> They still need a source. If you know one, <Link href="/suggest">tell us</Link>.</li>
+          <li><strong>{n("pick")} are personal picks.</strong> Bennett, who makes this guide, vouches for them as queer friendly.</li>
         </ul>
         <h2>What the labels mean</h2>
         <ul>
           <li><strong>By and for LGBTQ+ people:</strong> a space, group or event made for the community.</li>
           <li><strong>LGBTQ+ owned:</strong> a source names it as LGBTQ+ owned.</li>
-          <li><strong>Welcoming:</strong> open to everyone. It's no guarantee of how any one visit will go.</li>
+          <li><strong>Queer friendly:</strong> not specifically an LGBTQ+ place, but a good one to go as you are. It's no guarantee of how any one visit will go.</li>
         </ul>
         <p>This isn't every queer place in Madison. If one is missing, or you'd like yours taken off, <Link href="/suggest">send a note</Link>.</p>
         <h2>Gone, but not forgotten</h2>
