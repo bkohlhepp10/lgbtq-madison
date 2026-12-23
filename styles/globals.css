@@ -70,9 +70,6 @@ button:disabled { opacity: 0.55; cursor: default; }
 
 /* The lakes, then the flag */
 .hero { position: relative; background: var(--land); overflow: hidden; height: clamp(27rem, 46vw, 43rem); }
-.isthmus { position: absolute; inset: 0; width: 100%; height: 100%; }
-.isthmus path { fill: var(--lake); }
-.isthmus circle { fill: var(--c); stroke: #fff; stroke-width: 3; }
 .hero h1 { position: relative; max-width: 86rem; margin: auto; padding: clamp(1.6rem, 4vw, 3.5rem) 1.5rem; }
 .hero h1 { font-size: clamp(3.3rem, 8.2vw, 8rem); line-height: 0.96; text-wrap: balance; }
 .flag { display: grid; grid-template-columns: repeat(6, 1fr); }
@@ -307,7 +304,6 @@ h2, h3, .page h2, .tour h2 { font-stretch: 75%; font-weight: 800; letter-spacing
 .t-space, .t-owned { border-radius: 999px; padding: 0.15rem 0.75rem; }
 .person .tie { font-weight: 600; background: none; padding: 0; }
 .map { border-radius: 1rem; }
-.map .leaflet-tile-pane { filter: grayscale(1) contrast(0.92) brightness(1.05); }
 .stop { border-left: 0; padding-left: 0; }
 .num { width: 2.6rem; height: 2.6rem; flex: none; border-radius: 50%; background: var(--c); color: var(--on); display: grid; place-items: center; font-size: 1.25rem; line-height: 1; }
 .walk { padding-left: 3.6rem; }
@@ -327,5 +323,16 @@ h2, h3, .page h2, .tour h2 { font-stretch: 75%; font-weight: 800; letter-spacing
 .exit { padding: 0.5rem 0.95rem; font-size: 0.95rem; }
 .tour h2 { margin: 0.2rem 0 0.4rem; }
 .flag li { min-width: 0; } .stripe { height: 100%; }
-@media (min-width: 701px) { .isthmus .under { display: none; } }
 @media (max-width: 700px) { .band-art .halo, .band-art .dot { display: none; } }
+
+/* Homepage picture: the skyline from Lake Monona (public/skyline.svg) */
+.hero { height: clamp(27rem, 49.375vw, 54rem); background: var(--land); }
+.skyline { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; max-width: none; }
+.hero h1 { font-size: clamp(3.2rem, 5.7vw, 6.4rem); padding-block: clamp(2rem, 3.6vw, 4rem); }
+@media (min-width: 961px) { .hero h1 { padding-right: calc(100% - 38vw); } }
+@media (max-width: 960px) {
+  .hero { height: calc(max(27rem, 77vw) + 10.5rem); }
+  .skyline { inset: auto auto 0 50%; height: max(27rem, 77vw); width: auto; aspect-ratio: 1600 / 790; transform: translateX(-67.5%); }
+  .hero h1 { padding-block: 1.5rem; }
+}
+@media (max-width: 400px) { .hero h1 { font-size: 3rem; } }
