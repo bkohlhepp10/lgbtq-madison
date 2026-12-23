@@ -1,3 +1,4 @@
+import { useT } from "../lib/i18n";
 import Link from "next/link";
 import Layout from "../components/Layout";
 
@@ -24,36 +25,37 @@ const YEARLY = [
 ];
 
 type Item = { when: string; what: string; where: string; id?: string };
-const Table = ({ items }: { items: Item[] }) => (
+const Table = ({ items }: { items: Item[] }) => { const t = useT(); return (
   <ul className="when">
     {items.map((i) => (
       <li key={i.what}>
-        <span className="w">{i.when}</span>
-        <span><strong>{i.id ? <Link href={`/place/${i.id}`}>{i.what}</Link> : i.what}</strong><br />{i.where}</span>
+        <span className="w">{t(i.when)}</span>
+        <span><strong>{i.id ? <Link href={`/place/${i.id}`}>{t(i.what)}</Link> : t(i.what)}</strong><br />{t(i.where)}</span>
       </li>
     ))}
   </ul>
-);
+); };
 
 export default function Events() {
+  const t = useT();
   return (
-    <Layout title="LGBTQ+ events in Madison | The Pride Guide" description="Live calendars, regular meetups and yearly festivals for LGBTQ+ Madison.">
-      <div className="band n-shop"><div className="page"><h1>What's on</h1></div></div>
+    <Layout title={t("LGBTQ+ events in Madison | The Pride Guide")} description={t("Live calendars, regular meetups and yearly festivals for LGBTQ+ Madison.")}>
+      <div className="band n-shop"><div className="page"><h1>{t("What's on")}</h1></div></div>
       <div className="page">
-        <p className="lead">Going out tonight? <Link href="/plan">Plan a walkable night</Link>. Free this afternoon? <Link href="/tour">Walk Madison's queer history</Link>.</p>
-        <h2>Live calendars</h2>
-        <p>These are kept up to date by the people who run the events.</p>
+        <p className="lead">{t("Going out tonight?")}{" "}<Link href="/plan">{t("Plan a walkable night")}</Link>{t(". Free this afternoon?")}{" "}<Link href="/tour">{t("Walk Madison's queer history")}</Link>.</p>
+        <h2>{t("Live calendars")}</h2>
+        <p>{t("These are kept up to date by the people who run the events.")}</p>
         <ul className="plain">
           {CALENDARS.map((c) => (
-            <li key={c.name}><a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a> <span>{c.about}</span></li>
+            <li key={c.name}><a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a> <span>{t(c.about)}</span></li>
           ))}
         </ul>
-        <h2>Every week or month</h2>
-        <p className="notice">Some groups are paused or moved until OutReach reopens on February 1, 2027. Check with the group before you go.</p>
+        <h2>{t("Every week or month")}</h2>
+        <p className="notice">{t("Some groups are paused or moved until OutReach reopens on February 1, 2027. Check with the group before you go.")}</p>
         <Table items={REGULARS} />
-        <h2>Every year</h2>
+        <h2>{t("Every year")}</h2>
         <Table items={YEARLY} />
-        <p className="proof">Checked December 22, 2026.</p>
+        <p className="proof">{t("Checked December 22, 2026.")}</p>
       </div>
     </Layout>
   );

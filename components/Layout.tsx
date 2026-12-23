@@ -1,3 +1,4 @@
+import { useT } from "../lib/i18n";
 import Head from "next/head";
 import Link from "next/link";
 import { useRouter } from "next/router";
@@ -27,7 +28,10 @@ export default function Layout({
   children: React.ReactNode;
   feedback?: boolean;
 }) {
-  const { pathname, asPath } = useRouter();
+  const t = useT();
+  const { pathname, asPath, locale } = useRouter();
+  const other = locale === "es" ? "en" : "es";
+  const url = (l: string) => `https://lgbtq-madison.vercel.app${l === "es" ? "/es" : ""}${asPath.split(/[?#]/)[0].replace(/^\/$/, "") || (l === "es" ? "" : "/")}`;
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [asPath]);
 
@@ -39,44 +43,45 @@ export default function Layout({
         <meta name="description" content={description} />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
+        <link rel="canonical" href={url(locale ?? "en")} />
+        <link rel="alternate" hrefLang="en" href={url("en")} />
+        <link rel="alternate" hrefLang="es" href={url("es")} />
         <meta property="og:type" content="website" />
       </Head>
-      <a className="skip" href="#main">Skip to content</a>
+      <a className="skip" href="#main">{t("Skip to content")}</a>
       <header className="top">
         <div className="top-in">
           <Link href="/" className="brand">
-            <img src="/icon.svg" alt="" width={26} height={26} />
-            The Pride Guide
-          </Link>
+            <img src="/icon.svg" alt="" width={26} height={26} />{t("The Pride Guide")}</Link>
           <button className="menu-btn" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
-            {open ? "Close" : "Menu"}
+            {open ? t("Close") : t("Menu")}
           </button>
-          <nav id="nav" className={open ? "nav open" : "nav"} aria-label="Main">
+          <nav id="nav" className={open ? "nav open" : "nav"} aria-label={t("Main")}>
             {NAV.map((n) => (
               <Link key={n.href} href={n.href} aria-current={pathname === n.href ? "page" : undefined}>
-                {n.label}
+                {t(n.label)}
               </Link>
             ))}
+            <Link href={asPath} locale={other} lang={other} hrefLang={other} className="lang" scroll={false}>{other === "es" ? "Español" : "English"}</Link>
           </nav>
-          <Link href="/help" className="help-btn">Get help<span className="wide-only"> now</span></Link>
+          <Link href="/help" className="help-btn">{t("Get help")}<span className="wide-only">{" "}{t("now")}</span></Link>
         </div>
       </header>
       <main id="main">{children}</main>
       {feedback && <Feedback />}
       <footer className="foot">
         <div className="foot-in">
-          <p>Made in Madison by Bennett Kohlhepp.</p>
+          <p>{t("Made in Madison by Bennett Kohlhepp.")}</p>
           <p>
-            <Link href="/suggest">Suggest a place</Link>
-            <Link href="/coming-out">Coming out</Link>
-            <Link href="/about">About</Link>
-            <a href="https://github.com/bkohlhepp10/lgbtq-madison">Code on GitHub</a>
+            <Link href="/suggest">{t("Suggest a place")}</Link>
+            <Link href="/people">{t("People")}</Link>
+            <Link href="/coming-out">{t("Coming out")}</Link>
+            <Link href="/about">{t("About")}</Link>
+            <a href="https://github.com/bkohlhepp10/lgbtq-madison">{t("Code on GitHub")}</a>
           </p>
         </div>
       </footer>
-      <button className="exit" onClick={leave} title="Leaves this site right away and opens a weather page">
-        Quick exit
-      </button>
+      <button className="exit" onClick={leave} title={t("Leaves this site right away and opens a weather page")}>{t("Quick exit")}</button>
     </>
   );
 }

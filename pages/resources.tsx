@@ -1,3 +1,4 @@
+import { useT } from "../lib/i18n";
 import Link from "next/link";
 import Layout from "../components/Layout";
 
@@ -34,19 +35,20 @@ const GROUPS: { title: string; items: R[] }[] = [
 ];
 
 export default function Resources() {
+  const t = useT();
   return (
-    <Layout title="LGBTQ+ resources in Madison | The Pride Guide" description="Campus, Madison and national resources for LGBTQ+ people.">
-      <div className="band n-health"><div className="page"><h1>Resources</h1></div></div>
+    <Layout title={t("LGBTQ+ resources in Madison | The Pride Guide")} description={t("Campus, Madison and national resources for LGBTQ+ people.")}>
+      <div className="band n-health"><div className="page"><h1>{t("Resources")}</h1></div></div>
       <div className="page">
-        <p className="lead">Need to talk to someone right now? <Link href="/help">Go to crisis lines</Link>. Thinking about coming out? <Link href="/coming-out">Start here</Link>.</p>
+        <p className="lead">{t("Need to talk to someone right now?")}{" "}<Link href="/help">{t("Go to crisis lines")}</Link>{t(". Thinking about coming out?")}{" "}<Link href="/coming-out">{t("Start here")}</Link>.</p>
         {GROUPS.map((g) => (
           <section key={g.title}>
-            <h2>{g.title}</h2>
+            <h2>{t(g.title)}</h2>
             <ul className="plain">
               {g.items.map((r) => (
                 <li key={r.name}>
-                  {r.inside ? <Link href={r.url}>{r.name}</Link> : <a href={r.url} target="_blank" rel="noopener noreferrer">{r.name}</a>}{" "}
-                  <span>{r.about}</span>
+                  {r.inside ? <Link href={r.url}>{t(r.name)}</Link> : <a href={r.url} target="_blank" rel="noopener noreferrer">{t(r.name)}</a>}{" "}
+                  <span>{t(r.about)}</span>
                 </li>
               ))}
             </ul>

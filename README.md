@@ -43,3 +43,8 @@ Set `SHEETDB_URL` in Vercel under Settings > Environment Variables to use your o
 - Coordinates from the US Census Bureau
 - Typefaces: Anybody and Atkinson Hyperlegible
 - Each listing links to its source
+
+## People and Spanish
+
+- `data/people.ts` holds the people page. Only include an identity someone has shared publicly, and always add a source.
+- The whole site is in English and Spanish (`/es/...`). Spanish text lives in `data/es.ts`, matched to the English. After changing any English text, run `npm run check:es` to see what needs translating. Anything missing shows in English.

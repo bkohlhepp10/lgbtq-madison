@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "check:es": "node scripts/check-spanish.mjs"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^5.3.1",

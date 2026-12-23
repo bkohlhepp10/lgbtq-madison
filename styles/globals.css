@@ -243,3 +243,8 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .foot :focus-visible { outline-color: #fff; }
 .exit { position: fixed; right: 1rem; bottom: 1rem; z-index: 1000; background: #fff; color: var(--ink); border: 2px solid var(--ink); font-weight: 700; padding: 0.6rem 1rem; }
 .exit:hover { background: var(--ink); color: #fff; }
+
+/* Language switch and people */
+.nav .lang { text-decoration: underline; text-underline-offset: 3px; }
+.person h2 { margin: 0; }
+.person { scroll-margin-top: 80px; }

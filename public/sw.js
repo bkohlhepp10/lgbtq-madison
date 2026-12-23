@@ -1,6 +1,7 @@
 // Only runs for people who choose "Save this guide for offline".
-const C = "pride-guide-v1";
-const PAGES = ["/", "/help", "/plan", "/history", "/tour", "/santiago", "/events", "/resources", "/coming-out", "/about", "/icon.svg"];
+const C = "pride-guide-v2";
+const PAGES = ["/", "/help", "/plan", "/history", "/tour", "/people", "/santiago", "/events", "/resources", "/coming-out", "/about", "/icon.svg"];
+const ALL = [...PAGES, ...PAGES.filter((p) => p !== "/icon.svg").map((p) => (p === "/" ? "/es" : "/es" + p))];
 
 // Saves a file only while the offline copy exists, so removing it really removes it.
 const keep = async (key, res) => { if (await caches.has(C)) (await caches.open(C)).put(key, res); };
@@ -14,7 +15,7 @@ self.addEventListener("message", (e) => {
     try {
       const c = await caches.open(C);
       const assets = new Set(e.data.save);
-      for (const p of PAGES) {
+      for (const p of ALL) {
         const r = await fetch(p);
         if (!r.ok) throw new Error(p);
         await c.put(p, r.clone());
@@ -46,7 +47,7 @@ self.addEventListener("fetch", (e) => {
   }).catch(async () => {
     const hit = await caches.match(u.pathname, { ignoreVary: true });
     if (hit) return hit;
-    if (e.request.mode === "navigate") return (await caches.match("/", { ignoreVary: true })) || Response.error();
+    if (e.request.mode === "navigate") return (await caches.match(u.pathname.startsWith("/es") ? "/es" : "/", { ignoreVary: true })) || Response.error();
     return Response.error();
   }));
 });

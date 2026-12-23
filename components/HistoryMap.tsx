@@ -1,8 +1,10 @@
+import { useT } from "../lib/i18n";
 import { useEffect, useRef } from "react";
 import type { LayerGroup, Map as LMap } from "leaflet";
 import { SPOTS, openIn, type Spot } from "../data/history";
 
 export default function HistoryMap({ year, pick, onPick }: { year: number; pick: string | null; onPick: (n: string) => void }) {
+  const t = useT();
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<LMap | null>(null);
   const layer = useRef<LayerGroup | null>(null);
@@ -58,5 +60,5 @@ export default function HistoryMap({ year, pick, onPick }: { year: number; pick:
   }, []);
   useEffect(draw, [year, pick]);
 
-  return <div ref={box} className="map short" role="region" aria-label="Map of bars open in the chosen year. The same bars are in the list." />;
+  return <div ref={box} className="map short" role="region" aria-label={t("Map of bars open in the chosen year. The same bars are in the list.")} />;
 }

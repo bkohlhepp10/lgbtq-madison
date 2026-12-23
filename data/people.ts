@@ -1,0 +1,38 @@
+// People who shaped LGBTQ+ Madison. Only include someone's identity if they
+// have shared it publicly, and always link a source.
+export type Person = { id: string; name: string; years: string; known: string; story: string[]; see?: { label: string; href: string }; sources: { label: string; url: string }[] };
+
+export const PEOPLE: Person[] = [
+  { id: "judy-greenspan", name: "Judy Greenspan", years: "Born 1952", known: "Ran for school board as an out lesbian in 1973",
+    story: ["In 1972 Greenspan was a UW–Madison student in the Gay Liberation Front. A teacher at East High invited the group to speak, and the school district answered by banning gay and lesbian speakers from its high schools.", "So Greenspan ran for the Madison School Board. The campaign ended in the March 1973 primary, but it was one of the first in the country by an openly lesbian candidate. Greenspan also organized a group called Madison Gay Sisters."],
+    sources: [{ label: "Wisconsin Historical Society", url: "https://www.wisconsinhistory.org/Records/Article/CS16563" }, { label: "Women in Wisconsin", url: "https://womeninwisconsin.org/profile/judy-greenspan/" }] },
+  { id: "jim-yeadon", name: "Jim Yeadon", years: "On the City Council 1976–1980", known: "One of the country's first openly gay elected officials",
+    story: ["Yeadon was active in the Madison Alliance for Homosexual Equality. The City Council appointed him in October 1976, and he came out in the Daily Cardinal four days later.", "Voters elected him to a full term in spring 1977, months before Harvey Milk won in San Francisco."],
+    sources: [{ label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/our-history-dont-forget-the-third-coast/" }] },
+  { id: "rodney-scheel", name: "Rodney Scheel", years: "1951–1990", known: "Built the Back Door and the Hotel Washington",
+    story: ["Scheel opened the Back Door in 1972, then turned the run-down Hotel Washington into the heart of gay Madison. His MAGIC Picnic became the city's Pride celebration.", "He wrote that he wanted a place where people could \"come and be comfortable.\" He died of AIDS in July 1990, and housing for people living with AIDS was later named after him."],
+    see: { label: "Stand where the hotel was", href: "/tour" },
+    sources: [{ label: "Isthmus", url: "https://isthmus.com/archive/20-years-ago/rodney-scheels-good-life/" }, { label: "Wisconsin LGBTQ History Project", url: "https://www.wislgbthistory.com/people/people-directory/rodney-scheel" }] },
+  { id: "ricardo-gonzalez", name: "Ricardo González", years: "Born 1946", known: "Opened the Cardinal Bar and won a council seat",
+    story: ["Born in Cuba, González opened the Cardinal in 1974 as the city's first Latin gay bar. He sold it in 2017.", "In 1989 he was elected to the Madison Common Council. He's recognized as the first openly gay Latino elected to public office in the United States."],
+    see: { label: "The Cardinal is open again", href: "/place/cardinal-bar" },
+    sources: [{ label: "Wisconsin LGBTQ History Project", url: "https://www.wislgbthistory.com/people/people-directory/ricardo-gonzalez" }, { label: "Wisconsin Historical Society", url: "https://www.wisconsinhistory.org/record/property/HI17062/416-e-wilson-st" }] },
+  { id: "dick-wagner", name: "Dick Wagner", years: "1943–2021", known: "County leader who wrote our history down",
+    story: ["Wagner joined the Dane County Board in 1980 as its first openly gay member and led it for four years.", "He also became the historian of gay Wisconsin. His two books, We've Been Here All Along and Coming Out, Moving Forward, are a good place to read more."],
+    sources: [{ label: "The Cap Times", url: "https://captimes.com/news/government/madison-lgbtq-pioneer-dick-wagner-dies-at-78/article_80d1443a-1339-5c29-94a6-3398f3dc2a48.html" }, { label: "Wisconsin LGBTQ History Project", url: "https://archive.wislgbthistory.com/people/peo-w/wagner_dick.htm" }] },
+  { id: "kathleen-nichols", name: "Kathleen Nichols", years: "Active in the 1980s", known: "Took lesbian and gay issues to the governor",
+    story: ["Governor Tony Earl asked Nichols, a lesbian activist, and Dick Wagner to visit gay and lesbian communities around Wisconsin and find out what people needed.", "They told him to set up a council on lesbian and gay issues. It first met in April 1983, with the two of them in charge."],
+    sources: [{ label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/gay-and-lesbian-by-official-order/" }] },
+  { id: "david-clarenbach", name: "David Clarenbach", years: "Born 1953", known: "Helped pass the country's first gay rights law",
+    story: ["Clarenbach was 28 and in the State Assembly when he got a gay rights bill through the legislature. In February 1982 it became the first law of its kind in any state.", "He later said he never hid that he was gay, but nobody had asked him to talk about it publicly."],
+    sources: [{ label: "Windy City Times", url: "https://windycitytimes.com/lgbt/Wis-legislator-marks-30-years-since-gay-rights-bill/38593.html" }] },
+  { id: "tammy-baldwin", name: "Tammy Baldwin", years: "Born 1962", known: "First openly gay U.S. senator",
+    story: ["Baldwin was born in Madison and joined the Dane County Board in 1986. In 1998 she became the first openly gay person elected to Congress as a newcomer, and the first woman Wisconsin sent there.", "In 2012 she became the first openly gay person elected to the U.S. Senate."],
+    sources: [{ label: "Rutgers Center for American Women and Politics", url: "https://cawp.rutgers.edu/node/3166" }, { label: "Office of Senator Baldwin", url: "https://www.baldwin.senate.gov/about" }] },
+  { id: "lucia-nunez", name: "Lucía Nuñez", years: "1960–2024", known: "Madison's first civil rights director",
+    story: ["Nuñez left Cuba with her family as a child. She met her partner, Heidi, in the Peace Corps in Honduras, and moved to Madison in 1999 to lead Centro Hispano.", "In 2006 she became the first director of the city's Department of Civil Rights. Later she led equity work at Madison College."],
+    sources: [{ label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/pride-in-color-hall-of-fame/" }] },
+  { id: "rita-adair", name: "Rita Adair", years: "Born 1955", known: "Opened Madison's first women-centered sports bar",
+    story: ["Adair spent almost 30 years working for Dane County. With Adair's Lounge, she became the first African American to hold a liquor license in the downtown entertainment district.", "In November 2025 she opened Bernell's in honor of her late wife, Bernell Hooker, a champion of women's sports. A year later she announced it would close in December 2026."],
+    sources: [{ label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/pride-in-color-hall-of-fame/" }, { label: "In Business", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" }] },
+];

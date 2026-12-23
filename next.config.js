@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 module.exports = {
   poweredByHeader: false,
+  i18n: { locales: ["en", "es"], defaultLocale: "en", localeDetection: false },
   async redirects() {
     // The old "coming soon" page is now the real map on the home page.
     return [{ source: "/safe-space-map", destination: "/?view=map", permanent: false }];
