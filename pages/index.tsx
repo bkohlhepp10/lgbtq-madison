@@ -2,7 +2,6 @@ import { useT } from "../lib/i18n";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
-import Isthmus from "../components/Isthmus";
 import Layout from "../components/Layout";
 import PlaceMap from "../components/PlaceMap";
 import PlaceRow from "../components/PlaceRow";
@@ -15,8 +14,6 @@ import { NEEDS, Need, PLACES, Place } from "../data/places";
 const count = (n: Need) => PLACES.filter((p) => p.need === n).length;
 
 const milesFrom = (a: [number, number], p: Place) => miles({ lat: a[0], lng: a[1] }, p);
-
-const PINS = PLACES.filter((p) => p.lat != null);
 
 export default function Home() {
   const t = useT();
@@ -115,7 +112,7 @@ export default function Home() {
       description={t("{n} LGBTQ+ places, groups and services in Madison, on one map. Every listing says why it's here and when it was checked.", { n: PLACES.length })}
     >
       <section className="hero">
-        <Isthmus pins={PINS} />
+        <img className="skyline" src="/skyline.svg" alt="" width={1600} height={790} fetchPriority="high" />
         <h1>{t("What do you need in queer Madison?")}</h1>
       </section>
       <ul className="flag" aria-label={t("Filter by need")}>

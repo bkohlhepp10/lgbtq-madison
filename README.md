@@ -51,4 +51,4 @@ Set `SHEETDB_URL` in Vercel under Settings > Environment Variables to use your o
 
 ## The look
 
-The artwork is Madison's real shoreline (`lib/lakes.ts`, US Census, public domain), drawn by `components/Isthmus.tsx`. Colors are the variables at the top of `styles/globals.css`. Headings are Anybody at a condensed width, and text is Instrument Sans.
+The homepage picture is `public/skyline.svg`, drawn for this site. Inner pages use Madison's real shoreline (`lib/lakes.ts`, US Census, public domain), drawn by `components/Isthmus.tsx`. Colors are the variables at the top of `styles/globals.css`. Headings are Anybody at a condensed width, and text is Instrument Sans.
