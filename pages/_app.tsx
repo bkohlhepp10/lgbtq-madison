@@ -1,9 +1,17 @@
-import React from "react";
-import "../styles/globals.css";
 import type { AppProps } from "next/app";
+import { Analytics } from "@vercel/analytics/next";
+import "@fontsource-variable/anybody/standard.css";
+import "@fontsource/atkinson-hyperlegible/400.css";
+import "@fontsource/atkinson-hyperlegible/700.css";
+import "leaflet/dist/leaflet.css";
+import "../styles/globals.css";
+import { SavedProvider } from "../components/saved";
 
-function MyApp({ Component, pageProps }: AppProps) {
-  return <Component {...pageProps} />;
+export default function App({ Component, pageProps }: AppProps) {
+  return (
+    <SavedProvider>
+      <Component {...pageProps} />
+      <Analytics />
+    </SavedProvider>
+  );
 }
-
-export default MyApp;
