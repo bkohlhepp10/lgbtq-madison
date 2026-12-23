@@ -27,7 +27,7 @@ export default function History() {
   return (
     <Layout title="Queer Madison through time | The Pride Guide" description="Move through 80 years of LGBTQ+ bars in Madison on a map, from 1946 to today.">
       <div className="band n-faith"><div className="page wide"><h1>Queer Madison through time</h1>
-        <p className="lead">Move the slider to see which LGBTQ+ bars were open each year.</p></div></div>
+        <p className="lead">Move the slider to see which LGBTQ+ bars were open each year. Or <a href="/tour">take the walking tour</a> downtown.</p></div></div>
       <div className="page wide">
         <div className="clock">
           <output className="year" htmlFor="year">{year}</output>

@@ -2,6 +2,7 @@ import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import Layout from "../components/Layout";
 import { NEEDS, placeById } from "../data/places";
+import { TOUR } from "../data/tour";
 
 const EMPTY = { name: "", category: "", description: "", link: "", reason: "", website: "" };
 
@@ -11,10 +12,13 @@ export default function Suggest() {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const fix = typeof router.query.fix === "string" ? placeById(router.query.fix) : undefined;
 
+  const memory = TOUR.find((s) => s.id === router.query.memory);
+  const plain = !fix && !memory;
+
   useEffect(() => {
-    setForm(fix ? { ...EMPTY, name: fix.name, category: "Correction" } : EMPTY);
+    setForm(fix ? { ...EMPTY, name: fix.name, category: "Correction" } : memory ? { ...EMPTY, name: memory.title, category: "Memory" } : EMPTY);
     setState("idle");
-  }, [fix]);
+  }, [fix, memory]);
 
   const set = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setForm({ ...form, [e.target.name]: e.target.value });
@@ -38,11 +42,11 @@ export default function Suggest() {
 
   return (
     <Layout title="Suggest a place | The Pride Guide" description="Add a place to The Pride Guide or fix a listing." feedback={false}>
-      <div className="band n-food"><div className="page"><h1>{fix ? `Fix ${fix.name}` : "Suggest a place"}</h1></div></div>
+      <div className="band n-food"><div className="page"><h1>{fix ? `Fix ${fix.name}` : memory ? "Share a memory" : "Suggest a place"}</h1></div></div>
       <div className="page">
         {state === "done" ? (
           <div role="status">
-            <p className="lead">Got it, thank you. It'll be checked before it goes on the guide.</p>
+            <p className="lead">Got it, thank you. It'll be read before it goes on the guide.</p>
             <button className="solid" onClick={() => { router.replace("/suggest"); setState("idle"); }}>Suggest another place</button>
           </div>
         ) : (
@@ -50,7 +54,7 @@ export default function Suggest() {
             <label>Name of the place or group
               <input name="name" value={form.name} onChange={set} required maxLength={120} />
             </label>
-            {!fix && (
+            {plain && (
               <label>What is it for?
                 <select name="category" value={form.category} onChange={set} required>
                   <option value="">Choose one</option>
@@ -59,13 +63,19 @@ export default function Suggest() {
                 </select>
               </label>
             )}
-            <label>{fix ? "What's wrong, and what should it say?" : "Why is it good for LGBTQ+ people?"}
+            <label>{memory ? "What do you remember?" : fix ? "What's wrong, and what should it say?" : "Why is it good for LGBTQ+ people?"}
               <textarea name="reason" value={form.reason} onChange={set} required maxLength={1000} rows={4} />
             </label>
-            <label>Website or link <small>Optional, but it helps us check</small>
-              <input name="link" value={form.link} onChange={set} maxLength={400} inputMode="url" />
-            </label>
-            {!fix && (
+            {memory ? (
+              <label>How should we credit you? <small>Optional. A first name or "anonymous" is fine, and you can add an email if we may ask you more.</small>
+                <input name="link" value={form.link} onChange={set} maxLength={400} />
+              </label>
+            ) : (
+              <label>Website or link <small>Optional, but it helps us check</small>
+                <input name="link" value={form.link} onChange={set} maxLength={400} inputMode="url" />
+              </label>
+            )}
+            {plain && (
               <label>Anything else? <small>Optional</small>
                 <textarea name="description" value={form.description} onChange={set} maxLength={1000} rows={3} />
               </label>
@@ -83,9 +93,9 @@ export default function Suggest() {
               </p>
             )}
             <button className="solid" disabled={state === "sending"}>
-              {state === "sending" ? "Sending…" : fix ? "Send correction" : "Send suggestion"}
+              {state === "sending" ? "Sending…" : memory ? "Send memory" : fix ? "Send correction" : "Send suggestion"}
             </button>
-            <p className="proof">We don't ask who you are. Please don't include anyone's private information.</p>
+            <p className="proof">{memory ? "By sending this, you agree that we can publish it on the tour, lightly edited. Please don't name anyone who isn't publicly out." : "We don't ask who you are. Please don't include anyone's private information."}</p>
           </form>
         )}
       </div>
