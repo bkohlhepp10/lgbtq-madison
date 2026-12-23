@@ -56,7 +56,14 @@ button:disabled { opacity: 0.55; cursor: default; }
   .menu-btn { order: 2; padding-right: 0; }
   .brand { font-size: 1.05rem; gap: 0.35rem; }
   .wide-only { display: none; }
+  .menu-btn { padding-left: 0.35rem; }
   .exit { padding: 0.45rem 0.75rem; }
+}
+
+@media (max-width: 400px) {
+  .brand { font-size: 0.98rem; }
+  .brand img { width: 20px; }
+  .help-btn { padding-inline: 0.5rem; }
 }
 
 /* The flag */
