@@ -4,19 +4,15 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Layout from "../components/Layout";
 import PlaceMap from "../components/PlaceMap";
 import PlaceRow from "../components/PlaceRow";
+import Offline from "../components/Offline";
 import { useSaved } from "../components/saved";
+import { miles } from "../lib/geo";
+import { search } from "../lib/search";
 import { NEEDS, Need, PLACES, Place } from "../data/places";
 
 const count = (n: Need) => PLACES.filter((p) => p.need === n).length;
-const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f’']/g, "");
 
-const milesFrom = (a: [number, number], p: Place) => {
-  const r = (d: number) => (d * Math.PI) / 180;
-  const h =
-    Math.sin(r(p.lat! - a[0]) / 2) ** 2 +
-    Math.cos(r(a[0])) * Math.cos(r(p.lat!)) * Math.sin(r(p.lng! - a[1]) / 2) ** 2;
-  return 7918 * Math.asin(Math.sqrt(h));
-};
+const milesFrom = (a: [number, number], p: Place) => miles({ lat: a[0], lng: a[1] }, p);
 
 export default function Home() {
   const router = useRouter();
@@ -44,21 +40,21 @@ export default function Home() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [router.isReady]);
 
-  const shown = useMemo(() => {
-    const words = norm(q).split(/\s+/).filter(Boolean);
-    const list = PLACES.filter((p) => {
+  const { shown, labels, loose } = useMemo(() => {
+    const pool = PLACES.filter((p) => {
       if (shared && !shared.includes(p.id)) return false;
       if (need && p.need !== need) return false;
       if (ours && p.tie === "welcoming") return false;
       if (onlySaved && !saved.includes(p.id)) return false;
-      const text = norm(`${p.name} ${p.kind} ${p.about} ${p.why} ${p.address ?? ""}`);
-      return words.every((w) => text.includes(w));
+      return true;
     });
+    const found = search(pool, q);
+    const list = [...found.list];
     if (me) {
       const far = (p: Place) => (p.lat == null ? Infinity : milesFrom(me, p));
       list.sort((a, b) => (far(a) === far(b) ? 0 : far(a) - far(b)));
     }
-    return list;
+    return { shown: list, labels: found.labels, loose: found.loose };
   }, [q, need, ours, onlySaved, saved, shared, me]);
 
   const mapped = shown.filter((p) => p.lat != null).length;
@@ -140,7 +136,7 @@ export default function Home() {
           <div className="line">
             <label className="search">
               <span className="sr">Search places</span>
-              <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search drag, coffee, PrEP…" />
+              <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Try “quiet and sober” or “bailar”" />
             </label>
             <button className="opt" aria-pressed={ours} onClick={() => setOurs(!ours)}>LGBTQ+ run only</button>
             <button className="opt" aria-pressed={!!me} onClick={nearMe}>Near me</button>
@@ -158,9 +154,12 @@ export default function Home() {
           </p>
         )}
         <p className="status" role="status">
-          {shown.length} {shown.length === 1 ? "place" : "places"}, {mapped} on the map. {msg}
+          {shown.length} {shown.length === 1 ? "place" : "places"}, {mapped} on the map.
+          {labels.length > 0 && ` ${loose ? "Nothing fits all of that, so here's the closest to" : "Matching"}: ${labels.join(", ")}.`} {msg}
         </p>
         {onlySaved && saved.length > 0 && <button className="opt share" onClick={share}>Share my list</button>}
+
+        {onlySaved && <Offline />}
 
         <div className={`split v-${view}`}>
           <div className="col-list">

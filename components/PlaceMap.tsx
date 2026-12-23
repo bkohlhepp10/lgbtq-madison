@@ -16,11 +16,13 @@ export default function PlaceMap({
   selected,
   onSelect,
   me,
+  fit = false,
 }: {
   places: Place[];
   selected: string | null;
   onSelect: (id: string) => void;
   me: [number, number] | null;
+  fit?: boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<LMap | null>(null);
@@ -31,6 +33,11 @@ export default function PlaceMap({
   const latest = useRef({ places, selected, me });
   latest.current = { places, selected, me };
   const draw = useRef<() => void>(() => {});
+  // Zooms so that every pin is in view.
+  const frame = useRef(() => {
+    const pts = latest.current.places.filter((p) => p.lat != null).map((p) => [p.lat!, p.lng!] as [number, number]);
+    if (pts.length) map.current?.fitBounds(pts, { padding: [45, 45], maxZoom: 16 });
+  });
 
   useEffect(() => {
     let dead = false;
@@ -78,6 +85,7 @@ export default function PlaceMap({
         }
       };
       draw.current();
+      if (fit) frame.current();
     });
     return () => {
       dead = true;
@@ -90,6 +98,9 @@ export default function PlaceMap({
 
   // Redraw when the list or the selection changes.
   const ids = places.map((p) => p.id).join();
+  useEffect(() => {
+    if (fit) frame.current();
+  }, [ids, fit]);
   useEffect(() => {
     draw.current();
     const pin = selected && pins.current[selected];

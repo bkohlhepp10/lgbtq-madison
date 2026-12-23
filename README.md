@@ -19,6 +19,17 @@ All listings are in `data/places.ts`, with notes at the top of the file. Update 
 
 Leave out `address`, `lat` and `lng` if you aren't sure of them. The place still shows in the list, just not on the map. To find coordinates, use the free [US Census geocoder](https://geocoding.geo.census.gov/geocoder/).
 
+## Weekly check
+
+Every Monday, GitHub visits every link in the guide and opens an issue called "Listings to check" if any are broken, or if a listing hasn't been checked in 120 days. Run it yourself with `node scripts/check-listings.mjs`. You need Node 22.18 or newer for this one.
+
+## Other data
+
+- `data/history.ts`: the timeline. This file is shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), because its dates and addresses come from the [Wisconsin LGBTQ History Project](https://www.wislgbthistory.com/).
+- `data/santiago.ts`: the Santiago pilot, in Spanish and English.
+- `lib/night.ts`: moods and stops for the night planner.
+- `lib/search.ts`: the everyday words that search understands.
+
 ## Suggestions and feedback
 
 The suggestion form and the "Did this page help you?" buttons send rows to a Google Sheet through SheetDB. The sheet needs these column headers: `Name`, `Category`, `Description`, `Link`, `Reason`.

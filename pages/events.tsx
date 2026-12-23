@@ -40,6 +40,7 @@ export default function Events() {
     <Layout title="LGBTQ+ events in Madison | The Pride Guide" description="Live calendars, regular meetups and yearly festivals for LGBTQ+ Madison.">
       <div className="band n-shop"><div className="page"><h1>What's on</h1></div></div>
       <div className="page">
+        <p className="lead">Going out tonight? <Link href="/plan">Plan a walkable night</Link>.</p>
         <h2>Live calendars</h2>
         <p>These are kept up to date by the people who run the events.</p>
         <ul className="plain">

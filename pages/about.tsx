@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Layout from "../components/Layout";
+import Offline from "../components/Offline";
 import { CLOSED, PLACES } from "../data/places";
 
 const n = (k: string) => PLACES.filter((p) => p.proof === k).length;
@@ -30,12 +31,15 @@ export default function About() {
         </ul>
         <h2>Your privacy</h2>
         <ul>
+          <li>Searches run on your device and are never sent or saved.</li>
           <li>There are no accounts and no ads.</li>
           <li>Saved places and your location stay on your device.</li>
           <li>We count page visits with Vercel Web Analytics, which doesn't use cookies.</li>
           <li>The map loads its pictures from OpenStreetMap, so its servers see that someone opened a map.</li>
           <li>Suggestions and feedback go to a private spreadsheet. We don't ask for your name.</li>
         </ul>
+        <h2>Use it offline</h2>
+        <Offline />
         <h2>Who makes it</h2>
         <p>Bennett Kohlhepp, a student at UW–Madison. The code is <a href="https://github.com/bkohlhepp10/lgbtq-madison">open on GitHub</a>.</p>
       </div>
