@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import { useMemo, useState } from "react";
@@ -22,7 +23,7 @@ export default function Plan() {
 
   return (
     <Layout title={t("Plan a night out | The Pride Guide")} description={t("Pick a mood and get a walkable night out in queer Madison.")}>
-      <div className="band n-night"><div className="page wide"><h1>{t("Plan a night out")}</h1></div></div>
+      <div className="band n-night"><BandArt /><div className="page wide"><h1>{t("Plan a night out")}</h1></div></div>
       <div className="page wide">
         <fieldset className="chips">
           <legend>{t("What are you in the mood for?")}</legend>

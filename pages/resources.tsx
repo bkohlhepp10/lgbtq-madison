@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import Layout from "../components/Layout";
@@ -38,7 +39,7 @@ export default function Resources() {
   const t = useT();
   return (
     <Layout title={t("LGBTQ+ resources in Madison | The Pride Guide")} description={t("Campus, Madison and national resources for LGBTQ+ people.")}>
-      <div className="band n-health"><div className="page"><h1>{t("Resources")}</h1></div></div>
+      <div className="band n-health"><BandArt /><div className="page"><h1>{t("Resources")}</h1></div></div>
       <div className="page">
         <p className="lead">{t("Need to talk to someone right now?")}{" "}<Link href="/help">{t("Go to crisis lines")}</Link>{t(". Thinking about coming out?")}{" "}<Link href="/coming-out">{t("Start here")}</Link>.</p>
         {GROUPS.map((g) => (

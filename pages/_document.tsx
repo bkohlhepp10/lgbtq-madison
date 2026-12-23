@@ -4,7 +4,7 @@ export default function Document() {
   return (
     <Html>
       <Head>
-        <meta name="theme-color" content="#12284B" />
+        <meta name="theme-color" content="#1B1448" />
         <link rel="manifest" href="/manifest.webmanifest" />
         <link rel="apple-touch-icon" href="/icon-180.png" />
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />

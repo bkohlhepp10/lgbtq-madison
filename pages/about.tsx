@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import Layout from "../components/Layout";
@@ -10,7 +11,7 @@ export default function About() {
   const t = useT();
   return (
     <Layout title={t("How places are checked | The Pride Guide")} description={t("How The Pride Guide decides what to list, and what it does with your information.")}>
-      <div className="band n-people"><div className="page"><h1>{t("How this guide works")}</h1></div></div>
+      <div className="band n-people"><BandArt /><div className="page"><h1>{t("How this guide works")}</h1></div></div>
       <div className="page prose">
         <p className="lead">{t("A guide like this only helps if you can trust it, so every listing says why it's here and when someone last checked.")}</p>
         <h2>{t("Where listings come from")}</h2>

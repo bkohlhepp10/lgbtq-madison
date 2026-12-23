@@ -27,9 +27,9 @@ export default function HistoryMap({ year, pick, onPick }: { year: number; pick:
       const leaving = s.spans.some(([, b]) => b === year && year !== 2026);
       L.circleMarker([s.lat, s.lng + n * 0.0006], {
         radius: s.name === pick ? 14 : fresh ? 12 : 9,
-        color: s.name === pick ? "#12284B" : "#fff",
+        color: s.name === pick ? "#1B1448" : "#fff",
         weight: s.name === pick ? 4 : 2,
-        fillColor: fresh ? "#FFCB2E" : leaving ? "#4A5B78" : "#C8202F",
+        fillColor: fresh ? "#FFC21F" : leaving ? "#615B86" : "#E3203F",
         fillOpacity: 1,
       })
         .bindTooltip(document.createTextNode(s.name), { direction: "top", offset: [0, -8] })

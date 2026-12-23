@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import Layout from "../components/Layout";
@@ -40,7 +41,7 @@ export default function Events() {
   const t = useT();
   return (
     <Layout title={t("LGBTQ+ events in Madison | The Pride Guide")} description={t("Live calendars, regular meetups and yearly festivals for LGBTQ+ Madison.")}>
-      <div className="band n-shop"><div className="page"><h1>{t("What's on")}</h1></div></div>
+      <div className="band n-shop"><BandArt /><div className="page"><h1>{t("What's on")}</h1></div></div>
       <div className="page">
         <p className="lead">{t("Going out tonight?")}{" "}<Link href="/plan">{t("Plan a walkable night")}</Link>{t(". Free this afternoon?")}{" "}<Link href="/tour">{t("Walk Madison's queer history")}</Link>.</p>
         <h2>{t("Live calendars")}</h2>

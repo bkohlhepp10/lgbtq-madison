@@ -4,12 +4,12 @@ import type { CircleMarker, LayerGroup, Map as LMap } from "leaflet";
 import type { Place, Need } from "../data/places";
 
 export const PIN: Record<Need, string> = {
-  night: "#C8202F",
-  food: "#F58220",
-  shop: "#FFCB2E",
-  people: "#157A4E",
-  health: "#1C57B5",
-  faith: "#69309E",
+  night: "#E3203F",
+  food: "#FF7A1A",
+  shop: "#FFC21F",
+  people: "#0A8255",
+  health: "#1F63F0",
+  faith: "#9238E0",
 };
 
 export default function PlaceMap({
@@ -66,7 +66,7 @@ export default function PlaceMap({
         pins.current = {};
         // A straight dashed line shows the order of stops, not the exact streets.
         if (route) {
-          L.polyline(places.map((p) => [p.lat!, p.lng!] as [number, number]), { color: "#12284B", weight: 3, dashArray: "4 8", interactive: false }).addTo(layer.current!);
+          L.polyline(places.map((p) => [p.lat!, p.lng!] as [number, number]), { color: "#1B1448", weight: 3, dashArray: "4 8", interactive: false }).addTo(layer.current!);
         }
         const seen: Record<string, number> = {};
         for (const p of places) {
@@ -76,7 +76,7 @@ export default function PlaceMap({
           const n = (seen[key] = (seen[key] ?? -1) + 1);
           const pin: CircleMarker = L.circleMarker([p.lat, p.lng + n * 0.00035], {
             radius: p.id === selected ? 13 : 8,
-            color: p.id === selected ? "#12284B" : "#ffffff",
+            color: p.id === selected ? "#1B1448" : "#ffffff",
             weight: p.id === selected ? 4 : 2,
             fillColor: PIN[p.need],
             fillOpacity: 1,
@@ -87,7 +87,7 @@ export default function PlaceMap({
           pins.current[p.id] = pin;
         }
         if (me) {
-          L.circleMarker(me, { radius: 7, color: "#12284B", weight: 3, fillColor: "#fff", fillOpacity: 1 })
+          L.circleMarker(me, { radius: 7, color: "#1B1448", weight: 3, fillColor: "#fff", fillOpacity: 1 })
             .bindTooltip("You are here")
             .addTo(layer.current!);
         }

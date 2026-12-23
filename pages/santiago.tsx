@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useRouter } from "next/router";
 import Layout from "../components/Layout";
 import { GROUPS, SANTIAGO } from "../data/santiago";
@@ -14,7 +15,7 @@ export default function Santiago() {
   return (
     <Layout title="Santiago LGBTQ+ | The Pride Guide" description={T[lang].lead}>
       <div lang={lang}>
-        <div className="band n-health"><div className="page">
+        <div className="band n-health"><BandArt /><div className="page">
           <h1>{t.h}</h1>
           <p className="lead">{t.lead}</p>
         </div></div>

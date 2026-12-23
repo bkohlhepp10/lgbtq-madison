@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import Link from "next/link";
 import { useT } from "../lib/i18n";
 import { useEffect, useMemo, useState } from "react";
@@ -29,7 +30,7 @@ export default function History() {
 
   return (
     <Layout title={t("Queer Madison through time | The Pride Guide")} description={t("Move through 80 years of LGBTQ+ bars in Madison on a map, from 1946 to today.")}>
-      <div className="band n-faith"><div className="page wide"><h1>{t("Queer Madison through time")}</h1>
+      <div className="band n-faith"><BandArt /><div className="page wide"><h1>{t("Queer Madison through time")}</h1>
         <p className="lead">{t("Move the slider to see which LGBTQ+ bars were open each year. You can also")}{" "}<Link href="/tour">{t("take the walking tour")}</Link>{" "}{t("or")}{" "}<Link href="/people">{t("meet the people")}</Link>.</p></div></div>
       <div className="page wide">
         <div className="clock">
@@ -68,7 +69,7 @@ export default function History() {
           </div>
           <div>
             <HistoryMap year={year} pick={pick} onPick={setPick} />
-            <p className="key"><i style={{ background: "#FFCB2E" }} />{" "}{t("opened this year")}{" "}<i style={{ background: "#C8202F" }} />{" "}{t("open")}{" "}<i style={{ background: "#4A5B78" }} />{" "}{t("last year open")}</p>
+            <p className="key"><i style={{ background: "#FFC21F" }} />{" "}{t("opened this year")}{" "}<i style={{ background: "#E3203F" }} />{" "}{t("open")}{" "}<i style={{ background: "#615B86" }} />{" "}{t("last year open")}</p>
           </div>
         </div>
         <h2>{t("About this history")}</h2>

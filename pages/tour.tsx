@@ -1,3 +1,4 @@
+import { BandArt } from "../components/Isthmus";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -59,7 +60,7 @@ export default function Tour() {
 
   return (
     <Layout title={t("Walking tour of queer Madison | The Pride Guide")} description={t("A free {n}-stop walk through downtown Madison's LGBTQ+ history. About {m} minutes of walking.", { n: TOUR.length, m: total })}>
-      <div className="band n-faith"><div className="page wide">
+      <div className="band n-faith"><BandArt /><div className="page wide">
         <h1>{t("Walk through queer history")}</h1>
         <p className="lead">{t("{n} stops downtown and about {m} minutes of walking. Go in person or follow along from home.", { n: TOUR.length, m: total })}</p>
       </div></div>

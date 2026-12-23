@@ -48,3 +48,7 @@ Set `SHEETDB_URL` in Vercel under Settings > Environment Variables to use your o
 
 - `data/people.ts` holds the people page. Only include an identity someone has shared publicly, and always add a source.
 - The whole site is in English and Spanish (`/es/...`). Spanish text lives in `data/es.ts`, matched to the English. After changing any English text, run `npm run check:es` to see what needs translating. Anything missing shows in English.
+
+## The look
+
+The artwork is Madison's real shoreline (`lib/lakes.ts`, US Census, public domain), drawn by `components/Isthmus.tsx`. Colors are the variables at the top of `styles/globals.css`. Headings are Anybody at a condensed width, and text is Instrument Sans.
