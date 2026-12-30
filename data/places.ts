@@ -82,7 +82,7 @@ const OR = {
 };
 
 const DM_WHY = "On the city tourism office's list of LGBTQ+ owned and friendly businesses.";
-const PICK_WHY = "Not specifically an LGBTQ+ place. Bennett, who makes this guide, vouches for it as queer friendly.";
+const PICK_WHY = "My pick. It isn't an LGBTQ+ place, but it's queer friendly.";
 
 const faith = (
   id: string,
@@ -114,55 +114,55 @@ export const PLACES: Place[] = [
   // Go out tonight
   {
     id: "woofs", name: "Woof's", need: "night", kind: "Bar", tie: "owned", proof: "confirmed",
-    about: "Gay sports bar near the Capitol with daily specials and a seasonal patio. A longtime home for the bear and leather crowd.",
+    about: "Gay sports bar near the Capitol, and where the bear and leather crowd goes. There's a patio in summer.",
     why: "LGBTQ+ owned gay bar.",
     address: "114 King St", lat: 43.0747, lng: -89.38092, url: "https://madwoofs.com/", source: OL, checked: D,
   },
   {
     id: "five-nightclub", name: "FIVE Nightclub", need: "night", kind: "Dance club", tie: "space", proof: "confirmed",
-    about: "Big dance floor off the Beltline with drag, bingo and a dart league.",
+    about: "The big gay dance club, off the Beltline. They also do drag and bingo.",
     why: "Madison's queer nightclub.",
     address: "5 Applegate Ct", lat: 43.0329, lng: -89.40606, url: "https://fivenightclubmadison.com/", source: OL, checked: D,
   },
   {
     id: "shamrock", name: "Shamrock Bar & Grille", need: "night", kind: "Bar", tie: "space", proof: "confirmed",
-    about: "Neighborhood dive with food, a block from the Capitol Square.",
+    about: "Dive bar with food, a block off the Capitol Square.",
     why: "A gay bar since 1985.",
     address: "117 W Main St", lat: 43.07282, lng: -89.3844, url: "https://www.instagram.com/shamrockbarandgrille", source: DC, checked: D,
   },
   {
     id: "cardinal-bar", name: "The Cardinal Bar", need: "night", kind: "Bar and dance hall", tie: "owned", proof: "confirmed",
-    about: "Historic bar with Latin nights, live music and a tiled dance floor. It opened in 1974 and came back under new owners in 2023.",
+    about: "Opened in 1974, closed in 2017 and reopened in 2023 with new owners. Go for Latin night or live music. The dance floor is tile.",
     why: "LGBTQ+ bar with roots in Madison's gay and Latino communities.",
     address: "418 E Wilson St", lat: 43.07536, lng: -89.3774, phone: "608-298-7306", url: "https://thecardinalbarmadison.com/", source: OL, checked: D,
   },
   {
     id: "giant-jones", name: "Giant Jones Brewing", need: "night", kind: "Brewery", tie: "owned", proof: "listed",
-    about: "Certified organic brewery and tasting room that regularly hosts queer events.",
+    about: "Organic brewery with a taproom. They host a lot of queer events.",
     why: "Queer and trans owned, by wives Erika and Jessica.",
     address: "931 E Main St", lat: 43.0818, lng: -89.37164, url: "https://giantjones.com/", source: EC, checked: D,
   },
   {
     id: "herbiery", name: "The Herbiery", need: "night", kind: "Brewery", tie: "owned", proof: "listed",
-    about: "Taproom that brews with herbs and spices in place of hops. It closed in early 2025 and reopened that August.",
+    about: "They brew beer with herbs and spices, no hops. The taproom closed in early 2025 and reopened that August.",
     why: "Trans owned, and calls itself a queer-forward space.",
     address: "2015 Winnebago St, Suite 101", lat: 43.09265, lng: -89.35461, url: "https://isthmus.com/food-drink/beer/herbiery-taproom-news-madison-atwood/", source: OL, checked: D,
   },
   {
     id: "dyke-dive", name: "Dyke Dive", need: "night", kind: "Pop-up party", tie: "space", proof: "listed",
-    about: "Pop-up party for queer women and friends that moves between local bars. Check for the next date before you go.",
-    why: "Fills the gap left by Madison having no lesbian bar.",
+    about: "A party for queer women and their friends. It moves from bar to bar, so look up the next one first.",
+    why: "Madison doesn't have a lesbian bar, so this moves around.",
     source: { label: "City Cast Madison", url: "https://madison.citycast.fm/podcasts/dyke-dive-madisons-coolest-lesbian-pop-up" }, checked: D,
   },
   {
     id: "lesbian-pop-up-bar", name: "Lesbian Pop Up Bar", need: "night", kind: "Pop-up bar", tie: "space", proof: "confirmed",
-    about: "Monthly meet-up, also called LPub, that takes over a different Madison spot each time.",
+    about: "Once a month, in a different place each time. People also call it LPub.",
     why: "Run by and for lesbians, with other queer people and allies welcome.",
     source: { label: "Our Lives events", url: "https://ourliveswisconsin.com/events/category/madison-south-central/month/" }, checked: D,
   },
   {
     id: "bianca-lynn-breeze", name: "Bianca Lynn Breeze Productions", need: "night", kind: "Drag shows", tie: "space", proof: "confirmed",
-    about: "Drag shows and drag bingo at venues around the city.",
+    about: "Puts on drag shows and drag bingo around the city.",
     why: "Drag shows produced by local performer Bianca Lynn Breeze.",
     url: "https://www.visitmadison.com/listings/bianca-lynn-breeze-(blb)-productions/185943/", source: DM, checked: D,
   },
@@ -183,11 +183,11 @@ export const PLACES: Place[] = [
   },
   {
     id: "moms-bar", name: "Mom's Bar", need: "night", kind: "Bar", tie: "welcoming", proof: "pick",
-    about: "Laid-back dive bar.", why: PICK_WHY, checked: D,
+    about: "Dive bar.", why: PICK_WHY, checked: D,
   },
   {
     id: "roxxy", name: "Roxxy", need: "night", kind: "Party bar", tie: "welcoming", proof: "pick",
-    about: "Throwback bar with 2000s and 2010s hits and theme nights.",
+    about: "Plays 2000s and 2010s music and does theme nights.",
     why: PICK_WHY,
     address: "327 W Gorham St", lat: 43.07456, lng: -89.39193, phone: "608-283-1046", url: "https://www.roxxybar.com/madison-events/", checked: D,
   },
@@ -195,25 +195,25 @@ export const PLACES: Place[] = [
   // Coffee or a meal
   {
     id: "forward-craft", name: "Forward Craft & Coffee", need: "food", kind: "Coffee and beer", tie: "owned", proof: "listed",
-    about: "Coffee by day, taps by night, plus trivia and a cribbage league.",
+    about: "Coffee shop that turns into a beer bar at night. They run trivia and a cribbage league.",
     why: "LGBTQ+ and Asian American owned.",
     address: "2166 Atwood Ave", lat: 43.09313, lng: -89.35018, url: "https://forwardcraft.com/", source: OL, checked: D,
   },
   {
     id: "cargo-coffee", name: "Cargo Coffee", need: "food", kind: "Cafe", tie: "owned", proof: "listed",
-    about: "Travel-themed cafe that roasts its own beans, with food, beer and wine.",
+    about: "They roast their own coffee. You can also get food, beer or wine.",
     why: "Queer and family owned.",
     address: "750 E Washington Ave", lat: 43.0803, lng: -89.3764, phone: "608-709-1309", url: "https://www.visitmadison.com/listings/cargo-coffee/184737/", source: EC, checked: D,
   },
   {
     id: "fair-trade-coffee", name: "Fair Trade Coffee House", need: "food", kind: "Cafe", tie: "owned", proof: "listed",
-    about: "State Street coffee house with breakfast, lunch and house-baked goods. Handy for campus.",
+    about: "Coffee shop on State Street, close to campus. They bake in house and serve breakfast and lunch.",
     why: "LGBTQ+ owned.",
     address: "418 State St", lat: 43.07485, lng: -89.39208, phone: "608-268-0477", url: "https://www.visitmadison.com/listings/fair-trade-coffee-house/181873/", source: EC, checked: D,
   },
   {
     id: "java-cat", name: "Java Cat", need: "food", kind: "Cafe", tie: "owned", proof: "confirmed",
-    about: "East side cafe. An LGBTQ+ 50+ coffee group meets here on the first and third Tuesdays at 2 pm.",
+    about: "East side cafe where an LGBTQ+ 50+ coffee group meets at 2 pm on the first and third Tuesdays.",
     why: "LGBTQ+ owned, and a regular meeting spot.",
     address: "4221 Lien Rd", lat: 43.12118, lng: -89.31095, source: OR, checked: D,
   },
@@ -225,13 +225,13 @@ export const PLACES: Place[] = [
   },
   {
     id: "square-wine", name: "Square Wine Co.", need: "food", kind: "Wine bar and shop", tie: "owned", proof: "confirmed",
-    about: "Wines from small family growers, on the Capitol Square.",
+    about: "Wine from small family growers. It's on the Capitol Square.",
     why: "LGBTQ+ and woman owned.",
     address: "1 E Main St", lat: 43.07391, lng: -89.383, phone: "608-819-6191", url: "https://www.visitmadison.com/listings/square-wine-co/184887/", source: { label: "Destination Madison", url: "https://www.visitmadison.com/listings/square-wine-co/184887/" }, checked: D,
   },
   {
     id: "old-fashioned", name: "The Old Fashioned", need: "food", kind: "Wisconsin food", tie: "owned", proof: "listed",
-    about: "Cheese curds, brats and brandy old fashioneds on the Capitol Square.",
+    about: "Where to take someone who has never had cheese curds. On the Capitol Square.",
     why: "LGBTQ+ owned.",
     url: "https://www.visitmadison.com/listings/the-old-fashioned-tavern-%26-restaurant/176577/", source: IG, checked: D,
   },
@@ -246,23 +246,23 @@ export const PLACES: Place[] = [
   },
   {
     id: "heritage-tavern", name: "Heritage Tavern", need: "food", kind: "Farm-to-table", tie: "owned", proof: "listed",
-    about: "Farm-to-table dinner downtown, for a date or a celebration.", why: "Queer owned.", source: EC, checked: D,
+    about: "A nicer dinner downtown, with food from local farms.", why: "Queer owned.", source: EC, checked: D,
   },
   {
     id: "michaels-custard", name: "Michael's Frozen Custard", need: "food", kind: "Dessert", tie: "owned", proof: "listed",
-    about: "Madison frozen custard stand.", why: "Queer owned.", source: EC, checked: D,
+    about: "Frozen custard, plus burgers and hot dogs.", why: "Queer owned.", source: EC, checked: D,
   },
   {
     id: "lacys", name: "Lacy's Cafe", need: "food", kind: "Cafe", tie: "welcoming", proof: "listed",
-    about: "Local cafe.", why: DM_WHY, source: DM, checked: D,
+    about: "Small cafe with coffee, egg sandwiches and cake.", why: DM_WHY, source: DM, checked: D,
   },
   {
     id: "bubbling-teapot", name: "The Bubbling Teapot", need: "food", kind: "Tea", tie: "welcoming", proof: "listed",
-    about: "Local tea shop.", why: DM_WHY, source: DM, checked: D,
+    about: "Bubble tea on East Johnson Street.", why: DM_WHY, source: DM, checked: D,
   },
   {
     id: "shop-by-ebns", name: "The Shop by EBNS", need: "food", kind: "Cafe", tie: "welcoming", proof: "listed",
-    about: "Cold brew, chai and pastries, plus handmade goods, a block from the Memorial Union.",
+    about: "Coffee, chai and pastries a block from the Memorial Union. They also sell handmade things.",
     why: "On the city tourism office's list of LGBTQ+ owned and friendly businesses in May 2026.",
     address: "626 Langdon St", lat: 43.07584, lng: -89.39591, url: "https://www.visitmadison.com/listings/the-shop-by-ebns/185647/",
     source: { label: "Destination Madison", url: "https://madison.com/life-entertainment/community/article_8c061ef7-905a-5d6b-9265-0512d63cb163.html" }, checked: D,
@@ -273,77 +273,77 @@ export const PLACES: Place[] = [
   },
   {
     id: "madison-eats-tour", name: "Madison Eats LGBTQ+ Food Tour", need: "food", kind: "Walking tour", tie: "welcoming", proof: "listed",
-    about: "Guided food walk through LGBTQ+ owned stops, with local queer history. Available on request.",
+    about: "A guide walks you between LGBTQ+ owned food spots and tells you the history. You have to request it.",
     why: "A tour built around LGBTQ+ owned businesses.", source: EC, checked: D,
   },
   {
     id: "rigby", name: "The Rigby Pub & Grill", need: "food", kind: "Pub", tie: "welcoming", proof: "listed",
-    about: "Casual pub food and drinks off the Capitol Square.",
+    about: "Pub just off the Capitol Square.",
     why: "Has hosted the Lesbian Pop Up Bar.",
     address: "119 E Main St", lat: 43.07482, lng: -89.38154, source: { label: "Isthmus", url: "https://isthmus.com/events/lesbian-pop-up-bar-rigby/" }, checked: D,
   },
   {
     id: "mother-fools", name: "Mother Fool's Coffeehouse", need: "food", kind: "Cafe", tie: "welcoming", proof: "pick",
-    about: "Willy Street coffeehouse since 1994, with vegan baked goods, art and live music.", why: PICK_WHY,
+    about: "On Willy Street since 1994. The baked goods are vegan, and there's live music some nights.", why: PICK_WHY,
     address: "1101 Williamson St", lat: 43.082, lng: -89.36599, phone: "608-259-1301", url: "https://motherfools.com", checked: D,
   },
   {
     id: "leopolds", name: "Leopold's Books Bar Caffè", need: "food", kind: "Bookstore bar", tie: "welcoming", proof: "pick",
-    about: "Bookstore, bar and cafe in one, open into the evening near campus.", why: PICK_WHY,
+    about: "A bookstore with a bar and coffee counter in it, near campus.", why: PICK_WHY,
     address: "1301 Regent St", lat: 43.06768, lng: -89.4074, checked: D,
   },
   {
     id: "ancora", name: "Ancora Cafe + Bakery", need: "food", kind: "Cafe", tie: "welcoming", proof: "pick",
-    about: "Coffee and baked goods, with locations on King Street and University Avenue.", why: PICK_WHY, checked: D,
+    about: "Coffee and baked goods, on King Street and University Avenue.", why: PICK_WHY, checked: D,
   },
 
   // Shops and art
   {
     id: "room-of-ones-own", name: "A Room of One's Own", need: "shop", kind: "Bookstore", tie: "owned", proof: "listed",
-    about: "Independent feminist bookstore with a deep LGBTQ+ section and regular author events.",
+    about: "Feminist bookstore with a big LGBTQ+ section. Authors come through a lot.",
     why: "Queer and trans owned.",
     address: "2717 Atwood Ave", lat: 43.09384, lng: -89.34439, url: "https://roomofonesown.com/", source: OL, checked: D,
   },
   {
     id: "stageq", name: "StageQ", need: "shop", kind: "Theater", tie: "space", proof: "confirmed",
-    about: "Volunteer-led theater company at the Bartell. Its CapitalQ festival of new queer plays runs each June, and tickets are sliding scale.",
+    about: "Volunteers put on queer theater at the Bartell. CapitalQ, their festival of new plays, is in June. You pay what you can on a sliding scale.",
     why: "Stages work by queer artists.",
     address: "113 E Mifflin St", lat: 43.07665, lng: -89.38359, url: "https://www.stageq.org/", source: OL, checked: D,
   },
   {
     id: "big-gay-market", name: "The Big Gay Market", need: "shop", kind: "Makers market", tie: "space", proof: "confirmed",
-    about: "Seasonal market of queer artists and makers, plus a yearly Big Gay Prom. Locations change.",
+    about: "Queer artists sell their work here a few times a year. The same people run the Big Gay Prom. The location changes.",
     why: "Run for and stocked by LGBTQ+ artists.",
     url: "https://linktr.ee/thebiggaymarket", source: OL, checked: D,
   },
   {
     id: "communication", name: "Communication", need: "shop", kind: "Arts space", tie: "welcoming", proof: "confirmed",
-    about: "All-ages, sober space for shows, open mics, knit nights and art. Masks are required inside. It moved to Commercial Avenue in 2025.",
+    about: "Sober and all ages. They have shows, open mics and knit nights, and you need to wear a mask inside. Moved to Commercial Avenue in 2025.",
     why: PICK_WHY,
     address: "1741 Commercial Ave", lat: 43.10676, lng: -89.36205, url: "https://www.communicationmadison.com/", source: { label: "Isthmus", url: "https://isthmus.com/locations/communication/" }, checked: D,
   },
   {
     id: "fromagination", name: "Fromagination", need: "shop", kind: "Cheese shop", tie: "owned", proof: "listed",
-    about: "Wisconsin cheese, sandwiches and gifts on the Capitol Square.",
+    about: "Cheese shop on the Capitol Square. They make sandwiches too.",
     why: "Queer owned.",
     url: "https://www.visitmadison.com/listings/fromagination/175397/", source: EC, checked: D,
   },
   {
     id: "curious-crafter", name: "The Curious Crafter", need: "shop", kind: "Craft studio", tie: "welcoming", proof: "listed",
-    about: "Craft shop and studio for making something yourself.", why: DM_WHY,
+    about: "Pick a craft project and make it there, or take the kit home. On Cottage Grove Road.", why: DM_WHY,
     address: "4678 Cottage Grove Rd", lat: 43.08428, lng: -89.30156, url: "https://www.visitmadison.com/listings/the-curious-crafter/185599/", source: DM, checked: D,
   },
   {
     id: "wisco-home-goods", name: "Wisco Home Goods", need: "shop", kind: "Home and gifts", tie: "welcoming", proof: "listed",
-    about: "Local home goods.", why: DM_WHY, url: "https://www.visitmadison.com/listings/wisco-home-goods/185713/", source: DM, checked: D,
+    about: "Hand-poured candles and body care. You can take a candle-making class.", why: DM_WHY, url: "https://www.visitmadison.com/listings/wisco-home-goods/185713/", source: DM, checked: D,
   },
   {
     id: "kylees", name: "Kylee's Gift Cottage", need: "shop", kind: "Gifts", tie: "welcoming", proof: "listed",
-    about: "Local gift shop.", why: DM_WHY, source: DM, checked: D,
+    about: "Sells art and gifts by about 30 local artists. It's in Middleton, not Madison.", why: DM_WHY, source: DM, checked: D,
   },
   {
     id: "earthwise-pet", name: "EarthWise Pet", need: "shop", kind: "Pet supplies", tie: "welcoming", proof: "listed",
-    about: "Pet food, grooming and self-wash stations at more than one location.", why: DM_WHY,
+    about: "Pet food and grooming. You can wash your dog yourself. More than one location.", why: DM_WHY,
     url: "https://madison.earthwisepet.com/madison/", source: DM, checked: D,
   },
   {
@@ -352,31 +352,31 @@ export const PLACES: Place[] = [
   },
   {
     id: "fiddlesticks", name: "Fiddlesticks Knits", need: "shop", kind: "Yarn shop", tie: "owned", proof: "listed",
-    about: "Yarn shop and knitting community.", why: "Queer owned, as of 2024.",
+    about: "Yarn shop.", why: "Queer owned, as of 2024.",
     source: { label: "Once Upon a Journey", url: "https://onceuponajrny.com/queer-lesbian-madison/" }, checked: D,
   },
   {
     id: "wildewood", name: "Wildewood", need: "shop", kind: "Plants", tie: "welcoming", proof: "pick",
-    about: "Houseplants and pots, listed among the shops at Hilldale.", why: PICK_WHY, checked: D,
+    about: "Houseplants, at Hilldale.", why: PICK_WHY, checked: D,
   },
 
   // Find my people
   {
     id: "outreach", name: "OutReach LGBTQ+ Community Center", need: "people", kind: "Community center", tie: "space", proof: "confirmed",
-    about: "Support groups, trans services, elder services, housing help and harm reduction. It has served Madison for more than 50 years and runs the Magic Pride Festival each August.",
+    about: "If you don't know where to start, start here. They run support groups and trans and elder services, and they help with housing and harm reduction. They put on the Magic Pride Festival every August.",
     why: "Madison's LGBTQ+ community center.",
     notice: "Closed for its move until February 1, 2027, when it opens at this new address. Some groups are meeting online or elsewhere until then.",
     address: "1342 Dewey Ct", lat: 43.0864, lng: -89.3628, phone: "608-255-8582", url: "https://www.outreachmadisonlgbt.org/", source: OR, checked: D,
   },
   {
     id: "gscc", name: "Gender and Sexuality Campus Center", need: "people", kind: "Campus center", tie: "space", proof: "confirmed",
-    about: "UW–Madison's LGBTQ+ center in the Red Gym, room 137. Events, discussion groups, a queer library and scholarships.",
+    about: "Room 137 in the Red Gym. They have a queer library, and they give out scholarships. Check their calendar for discussion groups.",
     why: "Supports LGBTQ+ students, staff and allies.",
     address: "716 Langdon St", lat: 43.07587, lng: -89.39765, url: "https://lgbt.wisc.edu/", source: { label: "UW–Madison", url: "https://students.wisc.edu/make-a-gift/gender-sexuality-campus-center/" }, checked: D,
   },
   {
     id: "pride-society", name: "The Pride Society", need: "people", kind: "Student group", tie: "space", proof: "listed",
-    about: "Student group founded in 1983. Known for Pride Prom, a substance-free dance with drag performances.",
+    about: "Around since 1983. They throw Pride Prom, a substance-free dance with drag.",
     why: "LGBTQ+ student organization.", url: "https://lgbt.wisc.edu/get-involved/student-orgs/", source: DC, checked: D,
   },
   {
@@ -386,12 +386,12 @@ export const PLACES: Place[] = [
   },
   {
     id: "qgrads", name: "QGrads", need: "people", kind: "Student group", tie: "space", proof: "listed",
-    about: "A social space for LGBTQ+ graduate students at UW–Madison.",
+    about: "For LGBTQ+ grad students at UW–Madison who want to meet each other.",
     why: "LGBTQ+ student organization.", url: "https://lgbt.wisc.edu/get-involved/student-orgs/", source: { label: "UW–Madison", url: "https://lgbt.wisc.edu/get-involved/student-orgs/" }, checked: D,
   },
   {
     id: "queer-in-business", name: "Queer in Business", need: "people", kind: "Student group", tie: "space", proof: "listed",
-    about: "Social events and career connections. Allies and non-business students are welcome.",
+    about: "Socials and career events. You don't have to be a business student.",
     why: "LGBTQ+ student organization.", url: "https://lgbt.wisc.edu/get-involved/student-orgs/", source: { label: "UW–Madison", url: "https://lgbt.wisc.edu/get-involved/student-orgs/" }, checked: D,
   },
   {
@@ -401,7 +401,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "gay-gray-beyond", name: "Gay, Gray and Beyond", need: "people", kind: "50+ group", tie: "space", proof: "confirmed",
-    about: "Relaxed conversation for LGBTQ+ elders, second and fourth Thursdays 2–4 pm at the Madison Senior Center.",
+    about: "LGBTQ+ elders get together to talk at the Madison Senior Center, second and fourth Thursdays 2–4 pm.",
     why: "Part of the LGBTQ+ 50+ Alliance.",
     address: "330 W Mifflin St", lat: 43.0731, lng: -89.38885, url: OR.url, source: OR, checked: D,
   },
@@ -412,7 +412,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "gsafe", name: "GSAFE", need: "people", kind: "Youth advocacy", tie: "space", proof: "listed",
-    about: "Supports LGBTQ+ students, GSA clubs and educators in schools across Wisconsin.",
+    about: "Works with LGBTQ+ students, GSA clubs and teachers around Wisconsin.",
     why: "Works for LGBTQ+ youth.", url: "https://www.gsafewi.org/", source: { label: "City Cast Madison", url: "https://madison.citycast.fm/madison-explained/madison-organizations-transgender-rights" }, checked: D,
   },
   {
@@ -421,12 +421,12 @@ export const PLACES: Place[] = [
   },
   {
     id: "gay-hockey", name: "Madison Gay Hockey Association", need: "people", kind: "Sports", tie: "space", proof: "listed",
-    about: "One of the largest LGBTQ+ recreational hockey leagues anywhere, and known for welcoming new players.",
+    about: "One of the biggest LGBTQ+ rec hockey leagues anywhere. Beginners play too.",
     why: "Founded for LGBTQ+ players.", source: { label: "PBS Wisconsin", url: "https://pbswisconsin.org/wisconsin-pride/more-stories/queer-athletics-community-building/" }, checked: D,
   },
   {
     id: "minotaurs", name: "Madison Minotaurs Rugby", need: "people", kind: "Sports", tie: "space", proof: "listed",
-    about: "Gay-inclusive rugby club.", why: "Built for LGBTQ+ players and allies.", source: DC, checked: D,
+    about: "Gay-inclusive rugby club.", why: "For LGBTQ+ players and allies.", source: DC, checked: D,
   },
   {
     id: "badgerland-softball", name: "Badgerland Softball League", need: "people", kind: "Sports", tie: "space", proof: "listed",
@@ -434,32 +434,32 @@ export const PLACES: Place[] = [
   },
   {
     id: "perfect-harmony", name: "Perfect Harmony Chorus", need: "people", kind: "Choir", tie: "space", proof: "confirmed",
-    about: "Chorus for tenor, baritone and bass singers of any gender, going for more than 25 years.",
+    about: "Chorus for tenors, baritones and basses of any gender. More than 25 years old.",
     why: "Madison's LGBTQ+ and ally chorus.", url: "https://perfectharmonychorus.org/", source: { label: "Perfect Harmony", url: "https://perfectharmonychorus.org/" }, checked: D,
   },
   {
     id: "books-to-prisoners", name: "LGBT Books to Prisoners", need: "people", kind: "Volunteering", tie: "space", proof: "listed",
-    about: "Sends free books to incarcerated LGBTQ+ people across the country. A good way to help out.",
+    about: "Mails free books to LGBTQ+ people in prison all over the country. You can volunteer.",
     why: "Serves LGBTQ+ people in prison.", source: DC, checked: D,
   },
   {
     id: "trans-law-help", name: "Trans Law Help Wisconsin", need: "people", kind: "Legal help", tie: "space", proof: "listed",
-    about: "Volunteer help with changing your legal name and gender marker.",
+    about: "Volunteers who help you change your legal name and gender marker.",
     why: "Serves trans people in Wisconsin.", source: EC, checked: D,
   },
   {
     id: "our-lives", name: "Our Lives magazine", need: "people", kind: "News", tie: "space", proof: "confirmed",
-    about: "Madison's LGBTQ+ magazine, with news, an events calendar and directories.",
+    about: "Madison's LGBTQ+ magazine. Their events calendar is the best place to look for plans.",
     why: "LGBTQ+ publication.", url: "https://ourliveswisconsin.com/", source: OL, checked: D,
   },
   {
     id: "history-project", name: "Wisconsin LGBTQ History Project", need: "people", kind: "History", tie: "space", proof: "confirmed",
-    about: "Archive of queer Wisconsin that also leads walking tours.",
+    about: "Keeps an archive of queer Wisconsin history and leads walking tours.",
     why: "Preserves LGBTQ+ history.", url: "https://www.wislgbthistory.com/", source: DC, checked: D,
   },
   {
     id: "brittingham-park", name: "Brittingham Park", need: "people", kind: "Park", tie: "welcoming", proof: "pick",
-    about: "Lakeside park on Monona Bay, good for a picnic.", why: PICK_WHY, checked: D,
+    about: "Park on Monona Bay. Good for a picnic.", why: PICK_WHY, checked: D,
   },
 
   // Health
@@ -494,7 +494,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "sex-out-loud", name: "Sex Out Loud", need: "health", kind: "Peer education", tie: "welcoming", proof: "confirmed",
-    about: "Student-run office with free safer sex supplies, a library and confidential peer counseling. Suite 3143.",
+    about: "Students run it. You can get free safer sex supplies and talk to a peer counselor confidentially. There's a library too. Suite 3143.",
     why: "LGBTQ+ inclusive sex education.",
     address: "333 East Campus Mall", lat: 43.07247, lng: -89.39897, phone: "608-890-2138", url: "https://www.sexoutloud.org/",
     source: { label: "Sex Out Loud", url: "https://www.sexoutloud.org/" }, checked: D,
@@ -538,7 +538,7 @@ export const PLACES: Place[] = [
 
 // Shown on the About page, so people don't go looking for places that are gone.
 export const CLOSED = [
-  { name: "Bernell's", when: "Set to close December 16, 2026", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" },
+  { name: "Bernell's", when: "Announced it would close around December 16, 2026", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" },
   { name: "Delta Beer Lab", when: "Closed October 25, 2026", url: "https://ourliveswisconsin.com/article/delta-beer-lab-to-close-oct-25-ending-nearly-eight-years-of-beer-and-community-building/" },
   { name: "Daisy Café & Cupcakery", when: "Closed August 26, 2024", url: "https://www.wmtv15news.com/2024/08/05/daisy-cafe-cupcakery-close-after-15-years/" },
 ];

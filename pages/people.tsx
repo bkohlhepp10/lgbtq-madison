@@ -8,9 +8,9 @@ const COLORS = ["night", "food", "shop", "people", "health", "faith"];
 export default function People() {
   const t = useT();
   return (
-    <Layout title={t("People who shaped queer Madison | Out in Madison")} description={t("Ten people who changed LGBTQ+ life in Madison, Wisconsin.")}>
+    <Layout title={t("People who shaped queer Madison | Out in Madison")} description={t("Ten people from Madison's LGBTQ+ history.")}>
       <div className="band n-people"><div className="page"><h1>{t("People who shaped queer Madison")}</h1>
-        <p className="lead">{t("Candidates, bar owners, lawmakers and historians, in rough order of when they made their mark.")}</p></div></div>
+        <p className="lead">{t("Ten people worth knowing about, roughly in order.")}</p></div></div>
       <div className="page">
         <ul>
           {PEOPLE.map((p, i) => (
@@ -26,8 +26,8 @@ export default function People() {
           ))}
         </ul>
         <h2>{t("Who's missing?")}</h2>
-        <p>{t("Plenty of people. History tends to keep the names of those who ran for office or owned a business. Trans people, people of color and quiet organizers often got left out.")}</p>
-        <p>{t("Know someone who should be here?")} <Link href="/suggest?memory=person">{t("Tell us about them")}</Link>. {t("We only include people who have shared their own story publicly, or whose family has.")}</p>
+        <p>{t("A lot of people. Most of the names here ran for office or owned a business, because those are the names that got written down. Trans people and people of color got left out more often.")}</p>
+        <p>{t("Know someone who should be here?")} <Link href="/suggest?memory=person">{t("Tell me about them")}</Link>. {t("This page only includes people who told their own story publicly, or whose family did.")}</p>
         <p>{t("See the rest of the history:")} <Link href="/history">{t("the timeline")}</Link>, <Link href="/tour">{t("the walking tour")}</Link>.</p>
       </div>
     </Layout>

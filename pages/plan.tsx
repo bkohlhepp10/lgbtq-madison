@@ -21,7 +21,7 @@ export default function Plan() {
     (last > 1 ? `&waypoints=${places.slice(1, last).map((_, i) => spot(i + 1)).join("%7C")}` : "");
 
   return (
-    <Layout title={t("Plan a night out | Out in Madison")} description={t("Pick a mood and get a walkable night out in queer Madison.")}>
+    <Layout title={t("Plan a night out | Out in Madison")} description={t("Pick a mood and get a night out you can walk.")}>
       <div className="band n-night"><div className="page wide"><h1>{t("Plan a night out")}</h1></div></div>
       <div className="page wide">
         <fieldset className="chips">

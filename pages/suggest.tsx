@@ -49,7 +49,7 @@ export default function Suggest() {
       <div className="page">
         {state === "done" ? (
           <div role="status">
-            <p className="lead">{t("Got it, thank you. It'll be read before it goes on the guide.")}</p>
+            <p className="lead">{t("Thank you! I'll read it before it goes on the guide.")}</p>
             <button className="solid" onClick={() => { router.replace("/suggest"); setState("idle"); }}>{t("Suggest another place")}</button>
           </div>
         ) : (
@@ -68,11 +68,11 @@ export default function Suggest() {
               <textarea name="reason" value={form.reason} onChange={set} required maxLength={1000} rows={4} />
             </label>
             {memory ? (
-              <label>{t("How should we credit you?")}{" "}<small>{t("Optional. A first name or \"anonymous\" is fine, and you can add an email if we may ask you more.")}</small>
+              <label>{t("How should we credit you?")}{" "}<small>{t("Optional. A first name or \"anonymous\" is fine. Add an email if it's okay to ask you more.")}</small>
                 <input name="link" value={form.link} onChange={set} maxLength={400} />
               </label>
             ) : (
-              <label>{t("Website or link")}{" "}<small>{t("Optional, but it helps us check")}</small>
+              <label>{t("Website or link")}{" "}<small>{t("Optional, but it makes it easier to check")}</small>
                 <input name="link" value={form.link} onChange={set} maxLength={400} inputMode="url" />
               </label>
             )}
@@ -90,7 +90,7 @@ export default function Suggest() {
             <button className="solid" disabled={state === "sending"}>
               {state === "sending" ? t("Sending…") : memory ? t("Send memory") : fix ? t("Send correction") : t("Send suggestion")}
             </button>
-            <p className="proof">{memory ? t("By sending this, you agree that we can publish it in this guide, lightly edited. Please don't name anyone who isn't publicly out.") : t("We don't ask who you are. Please don't include anyone's private information.")}</p>
+            <p className="proof">{memory ? t("By sending this, you agree that it can be published in this guide, lightly edited. Please don't name anyone who isn't publicly out.") : t("You don't have to say who you are. Please don't include anyone's private information.")}</p>
           </form>
         )}
       </div>

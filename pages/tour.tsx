@@ -36,7 +36,7 @@ export default function Tour() {
     setMsg(t("Finding you…"));
     watch.current = navigator.geolocation.watchPosition(
       (p) => { setMe([p.coords.latitude, p.coords.longitude]); setMsg(t("Your location stays on this device.")); },
-      () => { unwatch(); setMe(null); setMsg(t("We can't see your location. You can still follow along with the Next button.")); },
+      () => { unwatch(); setMe(null); setMsg(t("Your location isn't available. You can still use the Next button.")); },
       { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 }
     );
   };
@@ -60,8 +60,8 @@ export default function Tour() {
   return (
     <Layout title={t("Walking tour of queer Madison | Out in Madison")} description={t("A free {n}-stop walk through downtown Madison's LGBTQ+ history. About {m} minutes of walking.", { n: TOUR.length, m: total })}>
       <div className="band n-faith"><div className="page wide">
-        <h1>{t("Walk through queer history")}</h1>
-        <p className="lead">{t("{n} stops downtown and about {m} minutes of walking. Go in person or follow along from home.", { n: TOUR.length, m: total })}</p>
+        <h1>{t("Walking tour")}</h1>
+        <p className="lead">{t("{n} stops downtown, about {m} minutes of walking. You can also read it at home.", { n: TOUR.length, m: total })}</p>
       </div></div>
       <div className="page wide" ref={top}>
         <nav className="dots" aria-label={t("Tour stops")}>
@@ -78,7 +78,7 @@ export default function Tour() {
               {stop.story.map((s) => <p key={s} className="story">{t(s)}</p>)}
               <p><strong>{t("Today:")}</strong> {t(stop.today)} {stop.place && <Link href={`/place/${stop.place}`}>{t("See the listing")}</Link>}</p>
               {away != null && (away < 0.04
-                ? <p className="here">{t("You're here. Look around you.")}</p>
+                ? <p className="here">{t("You're here.")}</p>
                 : <p className="proof">{away < 0.1 ? t("You're about a block away.") : t("You're about {n} miles away.", { n: away.toFixed(1) })}</p>)}
             </div>
             <div className="acts wide">
@@ -99,7 +99,7 @@ export default function Tour() {
                 </>
               ) : (
                 <>
-                  <p>{t("That's the end of the walk. Thanks for remembering these places.")}</p>
+                  <p>{t("That's the last stop.")}</p>
                   <div className="acts wide">
                     <Link className="solid" href="/history">{t("See the full timeline")}</Link>
                     <Link href="/people">{t("Meet the people")}</Link>

@@ -3,7 +3,7 @@ import Link from "next/link";
 import Layout from "../components/Layout";
 
 const CALENDARS = [
-  { name: "Our Lives", about: "The widest LGBTQ+ calendar for Madison and southern Wisconsin.", url: "https://ourliveswisconsin.com/events/category/madison-south-central/month/" },
+  { name: "Our Lives", about: "The biggest LGBTQ+ calendar for Madison and southern Wisconsin.", url: "https://ourliveswisconsin.com/events/category/madison-south-central/month/" },
   { name: "OutReach", about: "Support groups, socials and community meetings.", url: "https://outreachmadisonlgbt.org/calendar" },
   { name: "Gender and Sexuality Campus Center", about: "Events on the UW–Madison campus.", url: "https://today.wisc.edu/events/tag/gscc" },
   { name: "Destination Madison", about: "Bigger LGBTQ+ events around the city.", url: "https://visitmadison.com/plan/lgbtq/lgbtq-events/" },
@@ -39,7 +39,7 @@ const Table = ({ items }: { items: Item[] }) => { const t = useT(); return (
 export default function Events() {
   const t = useT();
   return (
-    <Layout title={t("LGBTQ+ events in Madison | Out in Madison")} description={t("Live calendars, regular meetups and yearly festivals for LGBTQ+ Madison.")}>
+    <Layout title={t("LGBTQ+ events in Madison | Out in Madison")} description={t("LGBTQ+ events in Madison, from weekly groups to Pride.")}>
       <div className="band n-shop"><div className="page"><h1>{t("What's on")}</h1></div></div>
       <div className="page">
         <p className="lead">{t("Going out tonight?")}{" "}<Link href="/plan">{t("Plan a walkable night")}</Link>{t(". Free this afternoon?")}{" "}<Link href="/tour">{t("Walk Madison's queer history")}</Link>.</p>

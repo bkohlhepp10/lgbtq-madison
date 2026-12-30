@@ -23,7 +23,7 @@ export function Proof({ place }: { place: Place }) {
   return (
     <p className="proof">
       {t(place.why)} {src && <>{t("Source:")}{" "}{src}. </>}
-      {place.proof === "listed" && t("We haven't confirmed the details ourselves. ")}{t("Checked")}{" "}{prettyDate(place.checked, t.es)}.
+      {place.proof === "listed" && t("The details haven't been double-checked. ")}{t("Checked")}{" "}{prettyDate(place.checked, t.es)}.
     </p>
   );
 }

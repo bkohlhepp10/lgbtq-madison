@@ -16,7 +16,7 @@ const or = (...f: Test[]): Test => (p, t) => f.some((g) => g(p, t));
 
 const IDEAS: { words: string; label: string; test: Test }[] = [
   { words: "sober dry nonalcoholic alcohol-free sobrio sobria", label: "sober", test: or(has(/sober|substance-free|al-anon/), (p) => p.kind === "Cafe" && p.id !== "cargo-coffee", ids("room-of-ones-own", "curious-crafter")) },
-  { words: "quiet calm chill relaxed cozy study tranquilo tranquila calma estudiar", label: "quiet", test: or((p) => ["Cafe", "Bookstore", "Tea", "Bookstore bar", "Craft studio", "Arts space"].includes(p.kind), has(/relaxed|quiet|laid-back/)) },
+  { words: "quiet calm chill relaxed cozy study tranquilo tranquila calma estudiar", label: "quiet", test: or((p) => ["Cafe", "Bookstore", "Tea", "Bookstore bar", "Craft studio", "Arts space"].includes(p.kind), ids("gay-gray-beyond", "moms-bar")) },
   { words: "dance dancing club clubbing party bailar discoteca fiesta", label: "dancing", test: has(/danc|dj|nightclub|\bclub\b.*(floor|dj)/) },
   { words: "drink drinks bar bars beer cocktail pub cerveza trago tragos", label: "drinks", test: has(/\bbar\b|brew|tap|wine|pub|beer|drinks/) },
   { words: "coffee cafe tea cafeteria te", label: "coffee", test: (p, t) => p.need === "food" && /coffee|cafe|tea/.test(t) },

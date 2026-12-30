@@ -34,7 +34,7 @@ const DHS = { label: "Wisconsin health department, June 2026", url: "https://www
 const LIVES = { label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/2025-lgbtq-health-services-directory-mental-health/" };
 
 export const CARE_NEEDS: { id: CareNeed; label: string; about: string }[] = [
-  { id: "testing", label: "HIV and STI testing", about: "Find out your status, or check in regularly." },
+  { id: "testing", label: "HIV and STI testing", about: "Find out your status." },
   { id: "prep", label: "PrEP", about: "Medicine that prevents HIV before you're exposed." },
   { id: "hormones", label: "Hormones", about: "Gender-affirming hormone therapy." },
   { id: "therapy", label: "Therapy", about: "Counseling and mental health care." },

@@ -28,7 +28,7 @@ export default function Feedback() {
   return (
     <section className="feedback" aria-live="polite">
       {state === "done" ? (
-        <p>{t("Thanks. That helps us decide what to fix next.")}</p>
+        <p>{t("Thanks!")}</p>
       ) : state === "error" ? (
         <p>{t("Your answer didn't go through.")}{" "}<button className="link" onClick={() => setState("ask")}>{t("Try again")}</button></p>
       ) : (

@@ -5,16 +5,16 @@ import Layout from "../components/Layout";
 export default function ComingOut() {
   const t = useT();
   return (
-    <Layout title={t("Coming out | Out in Madison")} description={t("Gentle, practical help with coming out, and people in Madison to talk to.")}>
-      <div className="band n-faith"><div className="page"><h1>{t("Coming out, at your own pace")}</h1></div></div>
+    <Layout title={t("Coming out | Out in Madison")} description={t("Help with coming out, and people in Madison you can talk to.")}>
+      <div className="band n-faith"><div className="page"><h1>{t("Coming out")}</h1></div></div>
       <div className="page prose">
-        <p className="lead">{t("There's no deadline and no right way to do this. You can tell one person, everyone or nobody yet.")}</p>
+        <p className="lead">{t("You don't have to tell anyone until you want to. Telling one person is enough to start.")}</p>
         <h2>{t("Before you tell someone")}</h2>
         <ul>
-          <li><strong>{t("Think about safety first.")}</strong>{" "}{t("If you rely on someone for housing or money and you're not sure how they'll react, it's okay to wait until you have a backup plan.")}</li>
-          <li><strong>{t("Start with your safest person.")}</strong>{" "}{t("That could be a friend, a cousin or a counselor.")}</li>
-          <li><strong>{t("Say who else knows.")}</strong>{" "}{t("Tell them whether it's private, so they don't share it for you.")}</li>
-          <li><strong>{t("Pick the way that suits you.")}</strong>{" "}{t("A text or a letter counts just as much as a conversation.")}</li>
+          <li>{t("If you depend on someone for housing or money and don't know how they'll react, it's okay to wait until you have a backup plan.")}</li>
+          <li>{t("Start with the person you trust most. It doesn't have to be family.")}</li>
+          <li>{t("Tell them who else knows and whether it's private, so they don't tell people for you.")}</li>
+          <li>{t("You can do it over text or in a letter if that's easier.")}</li>
         </ul>
         <h2>{t("If someone comes out to you")}</h2>
         <ul>

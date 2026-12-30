@@ -7,7 +7,7 @@ const GROUPS: { title: string; items: R[] }[] = [
   {
     title: "On campus",
     items: [
-      { name: "Gender and Sexuality Campus Center", about: "Events, discussion groups and staff who can point you the right way.", url: "/place/gscc", inside: true },
+      { name: "Gender and Sexuality Campus Center", about: "Go talk to the staff if you don't know who to ask.", url: "/place/gscc", inside: true },
       { name: "UHS trans and gender diverse health", about: "Hormone therapy, letters and counseling for UW–Madison students.", url: "/place/uhs", inside: true },
       { name: "Sex Out Loud", about: "Free safer sex supplies and peer counseling.", url: "/place/sex-out-loud", inside: true },
     ],
@@ -26,7 +26,7 @@ const GROUPS: { title: string; items: R[] }[] = [
     title: "Across the country",
     items: [
       { name: "Advocates for Trans Equality", about: "Know your rights and update your ID. Formerly the National Center for Transgender Equality.", url: "https://transequality.org/" },
-      { name: "GLMA", about: "Health professionals working for LGBTQ+ equality.", url: "https://glma.org/" },
+      { name: "GLMA", about: "A group for LGBTQ+ health professionals.", url: "https://glma.org/" },
       { name: "PFLAG", about: "Support for LGBTQ+ people and the families who love them.", url: "https://pflag.org/" },
       { name: "The Trevor Project", about: "Crisis support and information for LGBTQ+ young people.", url: "https://www.thetrevorproject.org/" },
       { name: "Trans Lifeline", about: "Peer support by and for trans people.", url: "https://translifeline.org/" },

@@ -11,11 +11,11 @@ export const VIBES = [
     { title: "Something to do", ids: ["room-of-ones-own", "square-wine", "leopolds"] },
     { title: "One last drink", ids: ["herbiery", "giant-jones", "shamrock"] } ] },
   { id: "date", label: "A date", stops: [
-    { title: "Wine to break the ice", ids: ["square-wine", "giant-jones"] },
+    { title: "Wine first", ids: ["square-wine", "giant-jones"] },
     { title: "Dinner", ids: ["dvino", "rigby"] },
     { title: "Keep it going", ids: ["cardinal-bar", "stageq", "high-noon-saloon"] } ] },
   { id: "sober", label: "No alcohol", stops: [
-    { title: "Coffee and a treat", ids: ["mother-fools", "fair-trade-coffee", "shop-by-ebns"] },
+    { title: "Coffee", ids: ["mother-fools", "fair-trade-coffee", "shop-by-ebns"] },
     { title: "Something to see", ids: ["gscc", "stageq", "room-of-ones-own"] } ] },
 ] as const;
 export type Vibe = (typeof VIBES)[number]["id"];

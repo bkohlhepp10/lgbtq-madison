@@ -51,7 +51,7 @@ export default function CarePage() {
         {c.students && <p className="kind"><span className="tie t-space">{t("UW–Madison students only")}</span></p>}
         <dl className="care">
           <dt>{t("Cost")}</dt><dd>{t(c.cost)}</dd>
-          <dt>{t("Getting in")}</dt><dd>{t(c.gettingIn)}{c.days != null && ` ${t("First appointment in about {n} days when we called.", { n: c.days })}`}</dd>
+          <dt>{t("Getting in")}</dt><dd>{t(c.gettingIn)}{c.days != null && ` ${t("First appointment in about {n} days when the clinic was called.", { n: c.days })}`}</dd>
           {c.hours && <><dt>{t("Hours")}</dt><dd>{t(c.hours)}</dd></>}
           {c.bus && <><dt>{t("Bus")}</dt><dd>{t("Routes")} {c.bus}</dd></>}
           {unknown.length > 0 && <><dt>{t("Ask about")}</dt><dd>{unknown.map((f) => t(f.label).toLowerCase()).join(", ")}</dd></>}
@@ -64,7 +64,7 @@ export default function CarePage() {
           <span className="where">{c.address}</span>
         </div>
         <p className="proof">
-          {c.called && <>{t("We called and confirmed this on {d}.", { d: prettyDate(c.called, t.es) })}{" "}</>}
+          {c.called && <>{t("Confirmed by phone on {d}.", { d: prettyDate(c.called, t.es) })}{" "}</>}
           {c.sources.length > 1 ? t("Sources:") : t("Source:")}{" "}
           {c.sources.map((s, i) => <span key={s.url}>{i > 0 && ", "}<a href={s.url} target="_blank" rel="noopener noreferrer">{t(s.label)}</a></span>)}. {t("Checked")} {prettyDate(c.checked, t.es)}.
         </p>
@@ -75,7 +75,7 @@ export default function CarePage() {
   return (
     <Layout title={t("Get care | Out in Madison")} description={t("Find HIV testing, PrEP, hormones and therapy in Madison by cost, insurance and language.")}>
       <div className="band n-health"><div className="page wide"><h1>{t("Get care")}</h1>
-        <p className="lead">{t("Find a clinic you can afford, that can see you, in your language.")}</p></div></div>
+        <p className="lead">{t("Pick what you need and what matters to you, and see which clinics fit.")}</p></div></div>
       <div className="page wide">
         <p className="notice"><strong>{t("Exposed to HIV in the last 72 hours?")}</strong> {t("Medicine called PEP can prevent it, and sooner is better. Go to an emergency room or urgent care now.")}</p>
 
@@ -109,9 +109,9 @@ export default function CarePage() {
         </div>
 
         <h2>{t("About this list")}</h2>
-        <p>{t("These answers come from clinic and health department websites. We haven't called to check them.")}</p>
+        <p>{t("These answers come from clinic and health department websites. Nobody has called the clinics to check them yet.")}</p>
         <p>{t("This is general information, not medical advice. Costs and hours change, so confirm when you call.")}</p>
-        <p>{t("It isn't every clinic in Madison. We picked places with a clear public source for what they offer.")} <Link href="/suggest">{t("Suggest a place")}</Link>.</p>
+        <p>{t("This isn't every clinic in Madison, only ones whose websites say clearly what they offer.")} <Link href="/suggest">{t("Suggest a place")}</Link>.</p>
         <p>{t("What you choose here stays on your device. If someone checks your phone, clear your history too.")}</p>
         <p>{t("In crisis, or just need to talk?")} <Link href="/help">{t("Go to crisis lines")}</Link>.</p>
       </div>

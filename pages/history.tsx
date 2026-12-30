@@ -72,9 +72,9 @@ export default function History() {
           </div>
         </div>
         <h2>{t("About this history")}</h2>
-        <p>{t("Bars were often the only public places to meet, so they left the clearest record. Many early ones weren't gay bars as we'd think of them now. They were places where gay people could gather, sometimes quietly.")}</p>
-        <p>{t("This map leaves out house parties, campus groups and coffeehouses, and some dates are approximate. If you remember something we've missed,")}{" "}<Link href="/suggest">{t("tell us")}</Link>.</p>
-        <p className="proof">{t("Bar dates and addresses come from the")}{" "}<a href="https://archive.wislgbthistory.com/business/bars-wis.htm">{t("Wisconsin LGBTQ History Project")}</a>{t(", shared under")}{" "}<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">{t("CC BY-NC-SA 4.0")}</a>{t(". We merged some name changes at the same address and wrote our own descriptions. This page's history data is shared under the same license.")}</p>
+        <p>{t("This is mostly bars because bars were often the only public place to meet, and they left records. A lot of the early ones weren't gay bars the way people mean it now. Gay people went there, sometimes quietly.")}</p>
+        <p>{t("House parties, campus groups and coffeehouses aren't on the map, and some dates are approximate. If you remember something that's missing,")}{" "}<Link href="/suggest">{t("send it in")}</Link>.</p>
+        <p className="proof">{t("Bar dates and addresses come from the")}{" "}<a href="https://archive.wislgbthistory.com/business/bars-wis.htm">{t("Wisconsin LGBTQ History Project")}</a>{t(", shared under")}{" "}<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">{t("CC BY-NC-SA 4.0")}</a>{t(". Some name changes at the same address are combined, and the descriptions were written for this site. This page's history data is shared under the same license.")}</p>
       </div>
     </Layout>
   );

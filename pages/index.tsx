@@ -110,7 +110,7 @@ export default function Home() {
   return (
     <Layout
       title={t("Out in Madison: LGBTQ+ places, people and care")}
-      description={t("{n} LGBTQ+ places, groups and services in Madison, on one map. Every listing says why it's here and when it was checked.", { n: PLACES.length })}
+      description={t("{n} LGBTQ+ places and groups in Madison, on a map.", { n: PLACES.length })}
     >
       <section className="hero">
         <h1>{t("What do you need in queer Madison?")}</h1>

@@ -51,12 +51,12 @@ export default function Gaps() {
           );
         })}
 
-        <h2>{t("How we worked this out")}</h2>
-        <p>{t("Each time is a typical weekday trip that arrives between noon and 2 pm. It runs from the middle of the neighborhood to the clinic door, with walking and bus changes included. It assumes you leave in time for your bus, so a missed bus adds more.")}</p>
-        <p>{t("These are estimates. The four trips we checked against Google Maps came out within about five minutes, so treat 28 and 33 minutes as about the same.")}</p>
-        <p>{t("We counted two places: Public Health Madison & Dane County and Vivent Health. We left out campus health, which is only for students, and Planned Parenthood, because its site doesn't say what a test costs.")}</p>
-        <p>{t("The list is every area with an active neighborhood association. Rush-hour and school buses aren't counted. University Apartments isn't listed, because we didn't include campus buses. Neither are Monona, Fitchburg, Middleton and Sun Prairie.")}</p>
-        <p>{t("Sources:")} <a href="https://www.cityofmadison.com/metro/routes-schedules" target="_blank" rel="noopener noreferrer">{t("Metro Transit timetables, December 6, 2026")}</a>, <a href="https://data-cityofmadison.opendata.arcgis.com/" target="_blank" rel="noopener noreferrer">{t("City of Madison open data")}</a>. {t("Clinic details come from the sources on our Get care page.")}</p>
+        <h2>{t("How the times were worked out")}</h2>
+        <p>{t("Each time is for a weekday trip that arrives between noon and 2 pm. It goes from the middle of the neighborhood to the clinic door and includes walking and changing buses. If you miss your bus, it will take longer.")}</p>
+        <p>{t("These are estimates. Four of the trips were compared with Google Maps and came out within about five minutes, so 28 and 33 minutes are basically the same.")}</p>
+        <p>{t("Only two places count here: Public Health Madison & Dane County and Vivent Health. Campus health is only for students, and Planned Parenthood's site doesn't say what a test costs, so they're left out.")}</p>
+        <p>{t("The list has every area with an active neighborhood association. It doesn't count rush-hour, school or campus buses, so University Apartments isn't listed. Monona, Fitchburg, Middleton and Sun Prairie aren't either.")}</p>
+        <p>{t("Sources:")} <a href="https://www.cityofmadison.com/metro/routes-schedules" target="_blank" rel="noopener noreferrer">{t("Metro Transit timetables, December 6, 2026")}</a>, <a href="https://data-cityofmadison.opendata.arcgis.com/" target="_blank" rel="noopener noreferrer">{t("City of Madison open data")}</a>. {t("Clinic details come from the sources on the Get care page.")}</p>
         <p><Link href="/care">{t("Find a clinic you can afford")}</Link></p>
       </div>
     </Layout>
