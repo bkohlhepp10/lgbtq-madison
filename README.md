@@ -48,3 +48,7 @@ Set `SHEETDB_URL` in Vercel under Settings > Environment Variables to use your o
 
 - `data/people.ts` holds the people page. Only include an identity someone has shared publicly, and always add a source.
 - The whole site is in English and Spanish (`/es/...`). Spanish text lives in `data/es.ts`, matched to the English. After changing any English text, run `npm run check:es` to see what needs translating. Anything missing shows in English.
+
+## Get care
+
+`data/care.ts` holds the clinics. Each answer is yes, no or ask, and "ask" means the clinic's sources don't say. After calling a clinic, update its answers and set `called` to the date, plus `days` (until a first appointment) and `bus` if you know them. The "Near a bus stop" and "Walk in" filters appear once a clinic matches.

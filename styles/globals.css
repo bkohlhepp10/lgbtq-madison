@@ -45,7 +45,7 @@ button:disabled { opacity: 0.55; cursor: default; }
 .menu-btn { display: none; padding: 0.5rem 0.75rem; font-weight: 700; }
 .help-btn { background: var(--ink); color: #fff; font-weight: 700; padding: 0.55rem 1rem; }
 .help-btn:hover { background: #1d3c6d; }
-@media (max-width: 1040px) {
+@media (max-width: 1260px) {
   .top-in { padding-inline: 1rem; gap: 0.25rem 0.5rem; }
   .menu-btn { display: block; }
   .nav { display: none; order: 9; width: 100%; flex-direction: column; }
@@ -248,3 +248,11 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .nav .lang { text-decoration: underline; text-underline-offset: 3px; }
 .person h2 { margin: 0; }
 .person { scroll-margin-top: 80px; }
+
+/* Get care */
+.care { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.3rem 0.75rem; margin: 0.5rem 0; }
+.care dt { font-weight: 700; }
+.row .acts .solid { text-decoration: none; }
+.page .notice + fieldset { margin-top: 1.5rem; }
+@media (max-width: 959px) { .care-map { display: block !important; order: -1; } .care-map .map { height: 17rem; min-height: 0; } }
+@media (max-width: 600px) { .care { grid-template-columns: minmax(0, 1fr); gap: 0; } .care dd { margin-bottom: 0.45rem; } }

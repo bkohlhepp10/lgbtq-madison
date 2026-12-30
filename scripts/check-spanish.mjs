@@ -5,6 +5,7 @@ import { PLACES, NEEDS, TIES, CLOSED } from "../data/places.ts";
 import { SPOTS, EVENTS } from "../data/history.ts";
 import { TOUR } from "../data/tour.ts";
 import { PEOPLE } from "../data/people.ts";
+import { CARE, CARE_NEEDS } from "../data/care.ts";
 
 const need = new Set();
 const add = (...x) => x.flat().forEach((s) => s && need.add(s));
@@ -14,6 +15,8 @@ add(Object.values(TIES), CLOSED.map((c) => c.when));
 SPOTS.forEach((s) => add(s.note));
 EVENTS.forEach((e) => add(e.text));
 TOUR.forEach((s) => add(s.title, s.story, s.today));
+CARE.forEach((c) => add(c.cost, c.gettingIn, c.hours, c.note, c.sources.map((s) => s.label)));
+CARE_NEEDS.forEach((n) => add(n.label, n.about));
 PEOPLE.forEach((p) => add(p.years, p.known, p.story, p.see?.label));
 const files = [...readdirSync("components").map((f) => `components/${f}`), ...readdirSync("pages").filter((f) => f.endsWith(".tsx")).map((f) => `pages/${f}`), "pages/place/[id].tsx"];
 for (const f of files) {

@@ -1,6 +1,6 @@
 // Only runs for people who choose "Save this guide for offline".
-const C = "pride-guide-v2";
-const PAGES = ["/", "/help", "/plan", "/history", "/tour", "/people", "/santiago", "/events", "/resources", "/coming-out", "/about", "/icon.svg"];
+const C = "pride-guide-v3";
+const PAGES = ["/", "/help", "/plan", "/history", "/tour", "/people", "/care", "/santiago", "/events", "/resources", "/coming-out", "/about", "/icon.svg"];
 const ALL = [...PAGES, ...PAGES.filter((p) => p !== "/icon.svg").map((p) => (p === "/" ? "/es" : "/es" + p))];
 
 // Saves a file only while the offline copy exists, so removing it really removes it.

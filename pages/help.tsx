@@ -39,7 +39,7 @@ export default function Help() {
         <p>{t("988 used to have a \"press 3\" option for LGBTQ+ youth. It was shut off, so Trevor and Trans Lifeline are the direct lines to LGBTQ+ support.")}</p>
         <p>{t("The Quick exit button swaps this page for a weather site. It doesn't erase your browser history, so clear that too if someone checks your phone.")}</p>
         <p className="proof">{t("Numbers checked against")}{" "}<a href="https://www.uhs.wisc.edu/medical/trans-health/">{t("University Health Services")}</a>{" "}{t("on December 22, 2026.")}</p>
-        <p>{t("Not an emergency? See")}{" "}<Link href="/?need=health">{t("clinics")}</Link>{" "}{t("or")}{" "}<Link href="/?need=people">{t("groups")}</Link>.</p>
+        <p>{t("Not an emergency? See")}{" "}<Link href="/care">{t("clinics")}</Link>{" "}{t("or")}{" "}<Link href="/?need=people">{t("groups")}</Link>.</p>
       </div>
     </Layout>
   );

@@ -40,7 +40,7 @@ export default function Resources() {
     <Layout title={t("LGBTQ+ resources in Madison | The Pride Guide")} description={t("Campus, Madison and national resources for LGBTQ+ people.")}>
       <div className="band n-health"><div className="page"><h1>{t("Resources")}</h1></div></div>
       <div className="page">
-        <p className="lead">{t("Need to talk to someone right now?")}{" "}<Link href="/help">{t("Go to crisis lines")}</Link>{t(". Thinking about coming out?")}{" "}<Link href="/coming-out">{t("Start here")}</Link>.</p>
+        <p className="lead">{t("Need to talk to someone right now?")}{" "}<Link href="/help">{t("Go to crisis lines")}</Link>{t(". Thinking about coming out?")}{" "}<Link href="/coming-out">{t("Start here")}</Link>. <Link href="/care">{t("Find a clinic you can afford")}</Link>.</p>
         {GROUPS.map((g) => (
           <section key={g.title}>
             <h2>{t(g.title)}</h2>
