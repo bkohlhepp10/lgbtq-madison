@@ -132,9 +132,9 @@ export const PLACES: Place[] = [
   },
   {
     id: "cardinal-bar", name: "The Cardinal Bar", need: "night", kind: "Bar and dance hall", tie: "owned", proof: "confirmed",
-    about: "Opened in 1974, closed in 2017 and reopened in 2023 with new owners. Go for Latin night or live music. The dance floor is tile.",
+    about: "I love dancing the night away at Cardinal Bar and Salsa Thursdays to feel like I'm back in Santiago. The salsa lesson starts at 8:30 pm on Thursdays, and it's $10. The bar opened in 1974, closed in 2017 and reopened in 2023. Live music, tile dance floor.",
     why: "LGBTQ+ bar with roots in Madison's gay and Latino communities.",
-    address: "418 E Wilson St", lat: 43.07536, lng: -89.3774, phone: "608-298-7306", url: "https://thecardinalbarmadison.com/", source: OL, checked: D,
+    address: "418 E Wilson St", lat: 43.07536, lng: -89.3774, phone: "608-298-7306", url: "https://thecardinalbarmadison.com/", source: OL, checked: "2026-12-30",
   },
   {
     id: "giant-jones", name: "Giant Jones Brewing", need: "night", kind: "Brewery", tie: "owned", proof: "listed",
@@ -183,7 +183,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "moms-bar", name: "Mom's Bar", need: "night", kind: "Bar", tie: "welcoming", proof: "pick",
-    about: "Dive bar.", why: PICK_WHY, checked: D,
+    about: "I love ending my night at Mom's for show tunes after a night out.", why: PICK_WHY, checked: D,
   },
   {
     id: "roxxy", name: "Roxxy", need: "night", kind: "Party bar", tie: "welcoming", proof: "pick",
@@ -289,7 +289,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "leopolds", name: "Leopold's Books Bar Caffè", need: "food", kind: "Bookstore bar", tie: "welcoming", proof: "pick",
-    about: "A bookstore with a bar and coffee counter in it, near campus.", why: PICK_WHY,
+    about: "I love to catch up with a friend at Leopold's over a specialty coffee and then browse the books.", why: PICK_WHY,
     address: "1301 Regent St", lat: 43.06768, lng: -89.4074, checked: D,
   },
   {
