@@ -14,10 +14,11 @@ export default function About() {
       <div className="page prose">
         <p className="lead">{t("Every listing says why it's here and when it was last checked.")}</p>
         <h2>{t("Who makes it")}</h2>
-        <p>{t("Bennett Kohlhepp, a student at UW–Madison. The code is")}{" "}<a href="https://github.com/bkohlhepp10/lgbtq-madison">{t("open on GitHub")}</a>.</p>
+        <p>{t("I'm Bennett Kohlhepp, a senior at UW–Madison. For two summers at camp I was the counselor for the gender-expansive cabin, for kids who didn't feel comfortable in a boys' or girls' cabin. It felt like giving them a space I didn't have. In 2026 I volunteered at Santiago Pride in Chile and was part of one of the floats.")}</p>
+        <p>{t("There are other LGBTQ+ guides out there, but I wanted one that felt more personal to Madison and had everything in one spot. It's small and local, so when something changes I can update it quickly. It also has things I haven't seen anywhere else, like how long the bus takes from your neighborhood to free or low-cost HIV testing.")}</p>
         <figure className="photo">
           <img src="/photos/santiago-pride-kiss.jpg" width={1500} height={1006} alt={t("Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.")} />
-          <figcaption>{t("At Santiago Pride in Chile.")}</figcaption>
+          <figcaption>{t("Santiago Pride, 2026.")}</figcaption>
         </figure>
         <h2>{t("Where listings come from")}</h2>
         <p>{n("confirmed")}{" "}{t("are confirmed.")}{" "}{t("That means a current website, calendar or news story shows the place is open.")}</p>
@@ -46,6 +47,7 @@ export default function About() {
         </ul>
         <h2>{t("Use it offline")}</h2>
         <Offline />
+        <p>{t("The code is")}{" "}<a href="https://github.com/bkohlhepp10/lgbtq-madison">{t("open on GitHub")}</a>.</p>
       </div>
     </Layout>
   );
