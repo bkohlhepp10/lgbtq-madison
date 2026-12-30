@@ -280,7 +280,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "ancora", name: "Ancora Cafe + Bakery", need: "food", kind: "Cafe", tie: "welcoming", proof: "pick",
-    about: "Coffee and baked goods, on King Street and University Avenue.", why: PICK_WHY, checked: D,
+    about: "I love to go to Ancora to catch up on schoolwork and have great coffee. They're on King Street and University Avenue.", why: PICK_WHY, checked: D,
   },
 
   // Shops and art

@@ -89,7 +89,7 @@ export const ES: Record<string, string> = {
   "Has hosted the Lesbian Pop Up Bar.": "Ha sido sede del Lesbian Pop Up Bar.",
   "Bookstore bar": "Librería y bar",
   "I love to catch up with a friend at Leopold's over a specialty coffee and then browse the books. It's near campus.": "Me encanta ponerme al día con una amistad en Leopold's con un café de especialidad y después mirar los libros. Está cerca del campus.",
-  "Coffee and baked goods, on King Street and University Avenue.": "Café y repostería, en King Street y University Avenue.",
+  "I love to go to Ancora to catch up on schoolwork and have great coffee. They're on King Street and University Avenue.": "Me encanta ir a Ancora para ponerme al día con las tareas y tomar un café buenísimo. Están en King Street y University Avenue.",
   "Bookstore": "Librería",
   "Feminist bookstore with a big LGBTQ+ section. Authors come through a lot.": "Librería feminista con una sección LGBTQ+ grande. Van muchos autores.",
   "Queer and trans owned.": "De dueños queer y trans.",
