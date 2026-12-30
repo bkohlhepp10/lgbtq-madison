@@ -19,6 +19,13 @@ export default function Santiago() {
           <p className="lead">{t.lead}</p>
         </div></div>
         <div className="page">
+          <figure className="photo">
+            <div className="pair">
+              <img src="/photos/santiago-pride-float.jpg" width={837} height={1046} alt={lang === "es" ? "Tres personas sonríen en un carro de la marcha mientras una agita una bandera del orgullo." : "Three people smile on a float at the march while one waves a Pride flag."} />
+              <img src="/photos/santiago-pride-friends.jpg" width={1000} height={1251} alt={lang === "es" ? "Cuatro amigos abrazados, de espaldas, con banderas del orgullo." : "Four friends seen from behind, arms around each other, holding Pride flags."} />
+            </div>
+            <figcaption>{lang === "es" ? "Con mis amigos en la Marcha del Orgullo de Santiago." : "With my friends at Santiago Pride."}</figcaption>
+          </figure>
           <p className="notice">{t.pilot}</p>
           <h2>{t.help}</h2>
           <ul className="plain">

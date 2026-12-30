@@ -276,3 +276,11 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .bus-link { margin: 1.25rem 0; }
 .bus-link .solid { display: inline-block; background: var(--ink); color: #fff; font-weight: 700; padding: 0.7rem 1.1rem; text-decoration: none; }
 .bus-link .solid:hover { text-decoration: underline; }
+
+/* Photos */
+.photo { margin: 0 0 1.75rem; }
+.page p + .photo { margin-top: 1rem; }
+.photo img { display: block; width: 100%; height: auto; }
+.photo figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.45rem; }
+.photo .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.photo .pair img { height: 100%; aspect-ratio: 4 / 5; object-fit: cover; }

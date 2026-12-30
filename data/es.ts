@@ -2,6 +2,8 @@
 // If you change English text anywhere, change it here too, then run
 // `npm run check:es` to see what's missing. Missing text shows in English.
 export const ES: Record<string, string> = {
+  "At Santiago Pride in Chile.": "En la Marcha del Orgullo de Santiago de Chile.",
+  "Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.": "Dos jóvenes con cintas arcoíris junto a una bandera del orgullo. Uno le da un beso en la mejilla al otro, que se ríe.",
   "Bar": "Bar",
   "Gay sports bar near the Capitol with daily specials and a seasonal patio. A longtime home for the bear and leather crowd.": "Bar gay deportivo cerca del Capitolio, con ofertas diarias y patio de temporada. Es el hogar de siempre de la comunidad bear y leather.",
   "LGBTQ+ owned gay bar.": "Bar gay de dueños LGBTQ+.",

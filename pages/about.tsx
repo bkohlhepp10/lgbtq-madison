@@ -13,6 +13,12 @@ export default function About() {
       <div className="band n-people"><div className="page"><h1>{t("How this guide works")}</h1></div></div>
       <div className="page prose">
         <p className="lead">{t("A guide like this only helps if you can trust it, so every listing says why it's here and when someone last checked.")}</p>
+        <h2>{t("Who makes it")}</h2>
+        <p>{t("Bennett Kohlhepp, a student at UW–Madison. The code is")}{" "}<a href="https://github.com/bkohlhepp10/lgbtq-madison">{t("open on GitHub")}</a>.</p>
+        <figure className="photo">
+          <img src="/photos/santiago-pride-kiss.jpg" width={1500} height={1006} alt={t("Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.")} />
+          <figcaption>{t("At Santiago Pride in Chile.")}</figcaption>
+        </figure>
         <h2>{t("Where listings come from")}</h2>
         <ul>
           <li><strong>{n("confirmed")}{" "}{t("have recent evidence.")}</strong>{" "}{t("We found a current website, calendar or news story showing the place is open or active.")}</li>
@@ -42,8 +48,6 @@ export default function About() {
         </ul>
         <h2>{t("Use it offline")}</h2>
         <Offline />
-        <h2>{t("Who makes it")}</h2>
-        <p>{t("Bennett Kohlhepp, a student at UW–Madison. The code is")}{" "}<a href="https://github.com/bkohlhepp10/lgbtq-madison">{t("open on GitHub")}</a>.</p>
       </div>
     </Layout>
   );
