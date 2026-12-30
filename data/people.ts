@@ -33,6 +33,6 @@ export const PEOPLE: Person[] = [
     story: ["Nuñez left Cuba with her family as a child. She met her partner, Heidi, in the Peace Corps in Honduras, and moved to Madison in 1999 to lead Centro Hispano.", "In 2006 she became the first director of the city's Department of Civil Rights. Later she led equity work at Madison College."],
     sources: [{ label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/pride-in-color-hall-of-fame/" }] },
   { id: "rita-adair", name: "Rita Adair", years: "Born 1955", known: "Opened Madison's first women-centered sports bar",
-    story: ["Adair spent almost 30 years working for Dane County. With Adair's Lounge, she became the first African American to hold a liquor license in the downtown entertainment district.", "In November 2025 she opened Bernell's, named for her late wife, Bernell Hooker, who coached women's basketball. A year later she announced it would close in December 2026."],
+    story: ["Adair spent almost 30 years working for Dane County. With Adair's Lounge, she became the first African American to hold a liquor license in the downtown entertainment district.", "In November 2025 she opened Bernell's, named for her late wife, Bernell Hooker, who coached women's basketball. It closed in December 2026."],
     sources: [{ label: "Our Lives magazine", url: "https://ourliveswisconsin.com/article/pride-in-color-hall-of-fame/" }, { label: "In Business", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" }] },
 ];

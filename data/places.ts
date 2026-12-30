@@ -289,7 +289,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "leopolds", name: "Leopold's Books Bar Caffè", need: "food", kind: "Bookstore bar", tie: "welcoming", proof: "pick",
-    about: "I love to catch up with a friend at Leopold's over a specialty coffee and then browse the books.", why: PICK_WHY,
+    about: "I love to catch up with a friend at Leopold's over a specialty coffee and then browse the books. It's near campus.", why: PICK_WHY,
     address: "1301 Regent St", lat: 43.06768, lng: -89.4074, checked: D,
   },
   {
@@ -538,7 +538,7 @@ export const PLACES: Place[] = [
 
 // Shown on the About page, so people don't go looking for places that are gone.
 export const CLOSED = [
-  { name: "Bernell's", when: "Announced it would close around December 16, 2026", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" },
+  { name: "Bernell's", when: "Closed December 2026", url: "https://ibmadison.com/lgbtq-owned-bernells-sports-bar-to-close/" },
   { name: "Delta Beer Lab", when: "Closed October 25, 2026", url: "https://ourliveswisconsin.com/article/delta-beer-lab-to-close-oct-25-ending-nearly-eight-years-of-beer-and-community-building/" },
   { name: "Daisy Café & Cupcakery", when: "Closed August 26, 2024", url: "https://www.wmtv15news.com/2024/08/05/daisy-cafe-cupcakery-close-after-15-years/" },
 ];

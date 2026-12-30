@@ -67,7 +67,7 @@ export const EVENTS: { year: number; text: string; url: string }[] = [
   { year: 1996, text: "Fire destroys the Hotel Washington on February 18, taking Rod's, the New Bar and Café Palms with it.", url: "https://www.wislgbthistory.com/places/places-directory/rods" },
   { year: 2019, text: "Plan B becomes Prism, which closes the same year.", url: "https://archive.wislgbthistory.com/business/bars-wis.htm" },
   { year: 2023, text: "The Cardinal Bar comes back, six years after it closed.", url: "https://madison.com/news/local/the-cardinal-bar-reopens/article_1c41bd3a-1780-11ee-a2ea-8bbfc295d836.html" },
-  { year: 2026, text: "Delta Beer Lab closes in October, and Bernell's says it will close in December. OutReach gets ready to move to Dewey Court.", url: "https://ourliveswisconsin.com/article/outreach-lgbtq-community-center-announces-move-to-williamson-marquette-neighborhood/" },
+  { year: 2026, text: "Delta Beer Lab closes in October, and Bernell's closes in December. OutReach gets ready to move to Dewey Court.", url: "https://ourliveswisconsin.com/article/outreach-lgbtq-community-center-announces-move-to-williamson-marquette-neighborhood/" },
 ];
 
 export const openIn = (s: Spot, y: number) => s.spans.some(([a, b]) => y >= a && y <= (b ?? LAST));
