@@ -7,7 +7,7 @@ export const VIBES = [
     { title: "Warm up", ids: ["woofs", "shamrock", "cardinal-bar"] },
     { title: "Dance", ids: ["sotto", "cardinal-bar"] } ] },
   { id: "chill", label: "Low-key", stops: [
-    { title: "Coffee first", ids: ["forward-craft", "cargo-coffee", "mother-fools", "fair-trade-coffee"] },
+    { title: "Coffee first", ids: ["forward-craft", "cargo-coffee", "fair-trade-coffee"] },
     { title: "Something to do", ids: ["room-of-ones-own", "square-wine", "leopolds"] },
     { title: "One last drink", ids: ["herbiery", "giant-jones", "shamrock"] } ] },
   { id: "date", label: "A date", stops: [
@@ -15,7 +15,7 @@ export const VIBES = [
     { title: "Dinner", ids: ["dvino", "rigby"] },
     { title: "Keep it going", ids: ["cardinal-bar", "stageq", "high-noon-saloon"] } ] },
   { id: "sober", label: "No alcohol", stops: [
-    { title: "Coffee", ids: ["mother-fools", "fair-trade-coffee", "shop-by-ebns"] },
+    { title: "Coffee", ids: ["fair-trade-coffee", "shop-by-ebns"] },
     { title: "Something to see", ids: ["gscc", "stageq", "room-of-ones-own"] } ] },
 ] as const;
 export type Vibe = (typeof VIBES)[number]["id"];

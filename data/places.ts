@@ -283,11 +283,6 @@ export const PLACES: Place[] = [
     address: "119 E Main St", lat: 43.07482, lng: -89.38154, source: { label: "Isthmus", url: "https://isthmus.com/events/lesbian-pop-up-bar-rigby/" }, checked: D,
   },
   {
-    id: "mother-fools", name: "Mother Fool's Coffeehouse", need: "food", kind: "Cafe", tie: "welcoming", proof: "listed",
-    about: "On Willy Street since 1994. The baked goods are vegan, and there's live music some nights.", why: "It isn't an LGBTQ+ place. It was listed as queer friendly in the first version of this guide.",
-    address: "1101 Williamson St", lat: 43.082, lng: -89.36599, phone: "608-259-1301", url: "https://motherfools.com", checked: D,
-  },
-  {
     id: "leopolds", name: "Leopold's Books Bar Caffè", need: "food", kind: "Bookstore bar", tie: "welcoming", proof: "pick",
     about: "I love to catch up with a friend at Leopold's over a specialty coffee and then browse the books. It's near campus.", why: PICK_WHY,
     address: "1301 Regent St", lat: 43.06768, lng: -89.4074, checked: D,
@@ -354,10 +349,6 @@ export const PLACES: Place[] = [
     id: "fiddlesticks", name: "Fiddlesticks Knits", need: "shop", kind: "Yarn shop", tie: "owned", proof: "listed",
     about: "Yarn shop.", why: "Queer owned, as of 2024.",
     source: { label: "Once Upon a Journey", url: "https://onceuponajrny.com/queer-lesbian-madison/" }, checked: D,
-  },
-  {
-    id: "wildewood", name: "Wildewood", need: "shop", kind: "Plants", tie: "welcoming", proof: "listed",
-    about: "Houseplants, at Hilldale.", why: "It isn't an LGBTQ+ place. It was listed as queer friendly in the first version of this guide.", checked: D,
   },
 
   // Find my people
