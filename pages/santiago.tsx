@@ -12,7 +12,7 @@ export default function Santiago() {
   const lang: Lang = useRouter().locale === "es" ? "es" : "en";
   const t = T[lang];
   return (
-    <Layout title="Santiago LGBTQ+ | The Pride Guide" description={T[lang].lead}>
+    <Layout title="Santiago LGBTQ+ | Out in Madison" description={T[lang].lead}>
       <div lang={lang}>
         <div className="band n-health"><div className="page">
           <h1>{t.h}</h1>

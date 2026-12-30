@@ -13,7 +13,7 @@ const LINES = [
 export default function Help() {
   const t = useT();
   return (
-    <Layout title={t("Get help now | The Pride Guide")} description={t("Crisis lines and support for LGBTQ+ people in Madison.")} feedback={false}>
+    <Layout title={t("Get help now | Out in Madison")} description={t("Crisis lines and support for LGBTQ+ people in Madison.")} feedback={false}>
       <div className="band n-ink"><div className="page"><h1>{t("Talk to someone now")}</h1></div></div>
       <div className="page">
         <div className="urgent">

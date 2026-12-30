@@ -1,6 +1,6 @@
-# The Pride Guide
+# Out in Madison
 
-A guide to LGBTQ+ places, groups and services in Madison, Wisconsin. Every listing says why it's here and when it was last checked.
+Formerly The Pride Guide. A guide to LGBTQ+ places, groups and services in Madison, Wisconsin. Every listing says why it's here and when it was last checked.
 
 Live site: https://lgbtq-madison.vercel.app
 

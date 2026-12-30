@@ -58,7 +58,7 @@ export default function Tour() {
     `https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=${encodeURIComponent(`${s.address}, Madison, WI`)}`;
 
   return (
-    <Layout title={t("Walking tour of queer Madison | The Pride Guide")} description={t("A free {n}-stop walk through downtown Madison's LGBTQ+ history. About {m} minutes of walking.", { n: TOUR.length, m: total })}>
+    <Layout title={t("Walking tour of queer Madison | Out in Madison")} description={t("A free {n}-stop walk through downtown Madison's LGBTQ+ history. About {m} minutes of walking.", { n: TOUR.length, m: total })}>
       <div className="band n-faith"><div className="page wide">
         <h1>{t("Walk through queer history")}</h1>
         <p className="lead">{t("{n} stops downtown and about {m} minutes of walking. Go in person or follow along from home.", { n: TOUR.length, m: total })}</p>

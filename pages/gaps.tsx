@@ -14,7 +14,7 @@ export default function Gaps() {
   const near = REACH.filter((r) => bandOf(r).id === "near").length;
 
   return (
-    <Layout title={t("Testing by bus | The Pride Guide")} description={t("How long the bus takes from every Madison neighborhood to free or low-cost HIV testing.")}>
+    <Layout title={t("Testing by bus | Out in Madison")} description={t("How long the bus takes from every Madison neighborhood to free or low-cost HIV testing.")}>
       <div className="band n-health"><div className="page wide"><h1>{t("Testing by bus")}</h1>
         <p className="lead">{t("From {far} of Madison's {all} neighborhoods, free or low-cost HIV testing is more than 30 minutes away by bus, or there's no all-day bus nearby.", { far: REACH.length - near, all: REACH.length })}</p></div></div>
       <div className="page wide">

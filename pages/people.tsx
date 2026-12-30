@@ -8,7 +8,7 @@ const COLORS = ["night", "food", "shop", "people", "health", "faith"];
 export default function People() {
   const t = useT();
   return (
-    <Layout title={t("People who shaped queer Madison | The Pride Guide")} description={t("Ten people who changed LGBTQ+ life in Madison, Wisconsin.")}>
+    <Layout title={t("People who shaped queer Madison | Out in Madison")} description={t("Ten people who changed LGBTQ+ life in Madison, Wisconsin.")}>
       <div className="band n-people"><div className="page"><h1>{t("People who shaped queer Madison")}</h1>
         <p className="lead">{t("Candidates, bar owners, lawmakers and historians, in rough order of when they made their mark.")}</p></div></div>
       <div className="page">

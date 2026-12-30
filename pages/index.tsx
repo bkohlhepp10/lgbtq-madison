@@ -86,7 +86,7 @@ export default function Home() {
   const share = async () => {
     const url = `${window.location.origin}${t.es ? "/es" : "/"}?list=${saved.join(",")}`;
     try {
-      if (navigator.share) await navigator.share({ title: t("My Pride Guide list"), url });
+      if (navigator.share) await navigator.share({ title: t("My Out in Madison list"), url });
       else { await navigator.clipboard.writeText(url); setMsg(t("Link copied.")); }
     } catch (e) {
       if ((e as Error).name !== "AbortError") setMsg(t("Copy this link: {url}", { url }));
@@ -108,11 +108,12 @@ export default function Home() {
 
   return (
     <Layout
-      title={t("The Pride Guide: LGBTQ+ places in Madison, Wisconsin")}
+      title={t("Out in Madison: LGBTQ+ places, people and care")}
       description={t("{n} LGBTQ+ places, groups and services in Madison, on one map. Every listing says why it's here and when it was checked.", { n: PLACES.length })}
     >
       <section className="hero">
         <h1>{t("What do you need in queer Madison?")}</h1>
+        <p className="hero-cap">{t("LGBTQ+ places, people and care, whether you're out or not.")}</p>
         <ul className="flag">
           {NEEDS.map((n) => (
             <li key={n.id}>

@@ -44,7 +44,7 @@ export default function Suggest() {
   };
 
   return (
-    <Layout title={t("Suggest a place | The Pride Guide")} description={t("Add a place to The Pride Guide or fix a listing.")} feedback={false}>
+    <Layout title={t("Suggest a place | Out in Madison")} description={t("Add a place to Out in Madison or fix a listing.")} feedback={false}>
       <div className="band n-food"><div className="page"><h1>{fix ? t("Fix {name}", { name: fix.name }) : memory ? t("Share a memory") : t("Suggest a place")}</h1></div></div>
       <div className="page">
         {state === "done" ? (

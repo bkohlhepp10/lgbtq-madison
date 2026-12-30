@@ -73,7 +73,7 @@ export default function CarePage() {
   };
 
   return (
-    <Layout title={t("Get care | The Pride Guide")} description={t("Find HIV testing, PrEP, hormones and therapy in Madison by cost, insurance and language.")}>
+    <Layout title={t("Get care | Out in Madison")} description={t("Find HIV testing, PrEP, hormones and therapy in Madison by cost, insurance and language.")}>
       <div className="band n-health"><div className="page wide"><h1>{t("Get care")}</h1>
         <p className="lead">{t("Find a clinic you can afford, that can see you, in your language.")}</p></div></div>
       <div className="page wide">

@@ -14,7 +14,7 @@ for (const e of EVENTS) add(e.url, `History, ${e.year}`);
 const visit = async (url) => {
   for (let i = 0; i < 2; i++) {
     try {
-      const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "User-Agent": "Mozilla/5.0 (compatible; PrideGuideLinkCheck; +https://github.com/bkohlhepp10/lgbtq-madison)" } });
+      const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "User-Agent": "Mozilla/5.0 (compatible; OutInMadisonLinkCheck; +https://github.com/bkohlhepp10/lgbtq-madison)" } });
       await r.body?.cancel();
       if (r.status === 404 || r.status === 410) return "gone";
       return r.ok ? "ok" : "unsure";

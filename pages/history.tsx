@@ -28,7 +28,7 @@ export default function History() {
   const start = () => { if (!play && year >= LAST) setYear(FIRST); setPlay(!play); };
 
   return (
-    <Layout title={t("Queer Madison through time | The Pride Guide")} description={t("Move through 80 years of LGBTQ+ bars in Madison on a map, from 1946 to today.")}>
+    <Layout title={t("Queer Madison through time | Out in Madison")} description={t("Move through 80 years of LGBTQ+ bars in Madison on a map, from 1946 to today.")}>
       <div className="band n-faith"><div className="page wide"><h1>{t("Queer Madison through time")}</h1>
         <p className="lead">{t("Move the slider to see which LGBTQ+ bars were open each year. You can also")}{" "}<Link href="/tour">{t("take the walking tour")}</Link>{" "}{t("or")}{" "}<Link href="/people">{t("meet the people")}</Link>.</p></div></div>
       <div className="page wide">

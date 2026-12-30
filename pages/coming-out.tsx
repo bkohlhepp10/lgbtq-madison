@@ -5,7 +5,7 @@ import Layout from "../components/Layout";
 export default function ComingOut() {
   const t = useT();
   return (
-    <Layout title={t("Coming out | The Pride Guide")} description={t("Gentle, practical help with coming out, and people in Madison to talk to.")}>
+    <Layout title={t("Coming out | Out in Madison")} description={t("Gentle, practical help with coming out, and people in Madison to talk to.")}>
       <div className="band n-faith"><div className="page"><h1>{t("Coming out, at your own pace")}</h1></div></div>
       <div className="page prose">
         <p className="lead">{t("There's no deadline and no right way to do this. You can tell one person, everyone or nobody yet.")}</p>

@@ -53,7 +53,7 @@ export default function Layout({
       <header className="top">
         <div className="top-in">
           <Link href="/" className="brand">
-            <img src="/icon.svg" alt="" width={26} height={26} />{t("The Pride Guide")}</Link>
+            <img src="/icon.svg" alt="" width={26} height={26} />{t("Out in Madison")}</Link>
           <button className="menu-btn" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
             {open ? t("Close") : t("Menu")}
           </button>
