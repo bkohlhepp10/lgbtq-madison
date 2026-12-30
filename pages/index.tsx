@@ -1,3 +1,4 @@
+import { CARE } from "../data/care";
 import { useT } from "../lib/i18n";
 import Link from "next/link";
 import { useRouter } from "next/router";
@@ -117,10 +118,17 @@ export default function Home() {
         <ul className="flag">
           {NEEDS.map((n) => (
             <li key={n.id}>
-              <button className={`stripe n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(n.id, true)}>
-                <span className="s-label">{t(n.label)}</span>
-                <span className="s-count">{count(n.id)}<span className="sr">{" "}{t("places")}</span></span>
-              </button>
+              {n.id === "health" ? (
+                <Link className="stripe n-health" href="/care">
+                  <span className="s-label">{t(n.label)}</span>
+                  <span className="s-count">{CARE.length}<span className="sr">{" "}{t("places")}</span></span>
+                </Link>
+              ) : (
+                <button className={`stripe n-${n.id}`} aria-pressed={need === n.id} onClick={() => pick(n.id, true)}>
+                  <span className="s-label">{t(n.label)}</span>
+                  <span className="s-count">{count(n.id)}<span className="sr">{" "}{t("places")}</span></span>
+                </button>
+              )}
             </li>
           ))}
         </ul>
