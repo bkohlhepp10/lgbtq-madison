@@ -178,7 +178,7 @@ export const PLACES: Place[] = [
   },
   {
     id: "roxxy", name: "Roxxy", need: "night", kind: "Party bar", tie: "welcoming", proof: "pick",
-    about: "Plays 2000s and 2010s music and does theme nights.",
+    about: "Roxxy is great to take a friend who's ready to hit the dance floor. They play 2000s and 2010s music and do theme nights.",
     why: PICK_WHY,
     address: "327 W Gorham St", lat: 43.07456, lng: -89.39193, phone: "608-283-1046", url: "https://www.roxxybar.com/madison-events/", checked: D,
   },

@@ -46,7 +46,7 @@ export const ES: Record<string, string> = {
   "My pick. It isn't an LGBTQ+ place, but it's queer friendly.": "Recomendación mía. No es un lugar LGBTQ+, pero es queer friendly.",
   "I love ending my night at Mom's for show tunes after a night out.": "Me encanta terminar la noche en Mom's con canciones de musicales después de salir.",
   "Party bar": "Bar de fiesta",
-  "Plays 2000s and 2010s music and does theme nights.": "Pone música de los 2000 y 2010 y hace noches temáticas.",
+  "Roxxy is great to take a friend who's ready to hit the dance floor. They play 2000s and 2010s music and do theme nights.": "Roxxy es ideal para llevar a una amistad con ganas de salir a la pista de baile. Ponen música de los 2000 y 2010 y hacen noches temáticas.",
   "Coffee and beer": "Café y cerveza",
   "Coffee shop that turns into a beer bar at night. They run trivia and a cribbage league.": "Cafetería que de noche se vuelve bar de cerveza. Hacen trivia y tienen una liga de cribbage.",
   "LGBTQ+ and Asian American owned.": "De dueños LGBTQ+ y asiático-estadounidenses.",
