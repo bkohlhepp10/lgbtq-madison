@@ -13,6 +13,7 @@ const NAV = [
   { href: "/care", label: "Get care" },
   { href: "/resources", label: "Resources" },
   { href: "/santiago", label: "Santiago" },
+  { href: "/about", label: "About" },
 ];
 
 // Swaps this page for a neutral one, so the Back button doesn't return here.
@@ -80,7 +81,6 @@ export default function Layout({
             <Link href="/suggest">{t("Suggest a place")}</Link>
             <Link href="/people">{t("People")}</Link>
             <Link href="/coming-out">{t("Coming out")}</Link>
-            <Link href="/about">{t("About")}</Link>
             <a href="https://github.com/bkohlhepp10/lgbtq-madison">{t("Code on GitHub")}</a>
           </p>
         </div>
