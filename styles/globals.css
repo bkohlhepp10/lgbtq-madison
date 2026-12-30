@@ -256,3 +256,19 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .page .notice + fieldset { margin-top: 1.5rem; }
 @media (max-width: 959px) { .care-map { display: block !important; order: -1; } .care-map .map { height: 17rem; min-height: 0; } }
 @media (max-width: 600px) { .care { grid-template-columns: minmax(0, 1fr); gap: 0; } .care dd { margin-bottom: 0.45rem; } }
+
+/* Testing by bus */
+.gap-pick { max-width: 26rem; margin-top: 1.5rem; }
+.gap-answer { min-height: 1rem; margin: 1rem 0; }
+.gap-answer p { margin: 0 0 0.35rem; }
+.gap-answer strong { font-size: 1.35rem; }
+.gap-key { list-style: none; padding: 0; margin: 1rem 0 0.75rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+.gap-key li { display: flex; align-items: center; gap: 0.45rem; }
+.gap-key i { width: 1.05rem; height: 1.05rem; border-radius: 50%; border: 2px solid var(--ink); flex: none; }
+.clinic-pin, .gap-key i.clinic-pin { background: #fff; border: 3px solid var(--ink); border-radius: 4px; color: var(--ink); font: 700 1.3rem/1.05 "Atkinson Hyperlegible", sans-serif; text-align: center; }
+.gap-key i.clinic-pin { width: 1.35rem; height: 1.35rem; font-size: 1rem; line-height: 0.95; font-style: normal; }
+.gap-map .map { height: 36rem; min-height: 0; }
+.gap-list { list-style: none; padding: 0; margin: 0.5rem 0 1.75rem; columns: 17rem; column-gap: 2.5rem; }
+.gap-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; border-bottom: 1px solid var(--soft); break-inside: avoid; }
+.gap-list li span:last-child:not(:first-child) { white-space: nowrap; }
+@media (max-width: 600px) { .gap-map .map { height: 26rem; } }

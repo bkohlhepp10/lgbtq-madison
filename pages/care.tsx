@@ -53,7 +53,7 @@ export default function CarePage() {
           <dt>{t("Cost")}</dt><dd>{t(c.cost)}</dd>
           <dt>{t("Getting in")}</dt><dd>{t(c.gettingIn)}{c.days != null && ` ${t("First appointment in about {n} days when we called.", { n: c.days })}`}</dd>
           {c.hours && <><dt>{t("Hours")}</dt><dd>{t(c.hours)}</dd></>}
-          {c.bus && <><dt>{t("Bus")}</dt><dd>{c.bus}</dd></>}
+          {c.bus && <><dt>{t("Bus")}</dt><dd>{t("Routes")} {c.bus}</dd></>}
           {unknown.length > 0 && <><dt>{t("Ask about")}</dt><dd>{unknown.map((f) => t(f.label).toLowerCase()).join(", ")}</dd></>}
         </dl>
         {c.note && <p>{t(c.note)}</p>}
@@ -64,7 +64,7 @@ export default function CarePage() {
           <span className="where">{c.address}</span>
         </div>
         <p className="proof">
-          {c.called ? t("We called and confirmed this on {d}.", { d: prettyDate(c.called, t.es) }) : t("We haven't called to confirm this yet.")}{" "}
+          {c.called && <>{t("We called and confirmed this on {d}.", { d: prettyDate(c.called, t.es) })}{" "}</>}
           {c.sources.length > 1 ? t("Sources:") : t("Source:")}{" "}
           {c.sources.map((s, i) => <span key={s.url}>{i > 0 && ", "}<a href={s.url} target="_blank" rel="noopener noreferrer">{t(s.label)}</a></span>)}. {t("Checked")} {prettyDate(c.checked, t.es)}.
         </p>
@@ -94,7 +94,7 @@ export default function CarePage() {
         <div className="split">
           <div className="col-list">
             {yes.length > 0 ? <ul className="rows">{yes.map((c) => <Row key={c.id} c={c} />)}</ul>
-              : <p className="empty">{t("Nothing is confirmed to match all of that.")}</p>}
+              : <p className="empty">{t("Nothing matches all of that.")}</p>}
             {maybe.length > 0 && <>
               <h2>{t("Worth a call")}</h2>
               <p>{t("These might match, but their websites don't say.")}</p>
@@ -106,7 +106,11 @@ export default function CarePage() {
           </div>
         </div>
 
+        <h2>{t("How far is it by bus?")}</h2>
+        <p>{t("We worked out the bus trip to free or low-cost HIV testing from every Madison neighborhood.")} <Link href="/gaps">{t("See the map")}</Link>.</p>
+
         <h2>{t("About this list")}</h2>
+        <p>{t("These answers come from clinic and health department websites. We haven't called to check them.")}</p>
         <p>{t("This is general information, not medical advice. Costs and hours change, so confirm when you call.")}</p>
         <p>{t("It isn't every clinic in Madison. We picked places with a clear public source for what they offer.")} <Link href="/suggest">{t("Suggest a place")}</Link>.</p>
         <p>{t("What you choose here stays on your device. If someone checks your phone, clear your history too.")}</p>

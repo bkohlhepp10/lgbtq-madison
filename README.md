@@ -52,3 +52,7 @@ Set `SHEETDB_URL` in Vercel under Settings > Environment Variables to use your o
 ## Get care
 
 `data/care.ts` holds the clinics. Each answer is yes, no or ask, and "ask" means the clinic's sources don't say. After calling a clinic, update its answers and set `called` to the date, plus `days` (until a first appointment) and `bus` if you know them. The "Near a bus stop" and "Walk in" filters appear once a clinic matches.
+
+## Testing by bus
+
+`/gaps` shows how long the bus takes from each neighborhood to free or low-cost HIV testing. The times are worked out by `node scripts/bus-times.mjs --show`, from Metro's weekday timetables and the city's open data. When Metro changes its schedule (the current one ends March 6, 2027), update the trips in that script and run it again.

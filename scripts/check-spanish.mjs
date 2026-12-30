@@ -18,6 +18,7 @@ TOUR.forEach((s) => add(s.title, s.story, s.today));
 CARE.forEach((c) => add(c.cost, c.gettingIn, c.hours, c.note, c.sources.map((s) => s.label)));
 CARE_NEEDS.forEach((n) => add(n.label, n.about));
 PEOPLE.forEach((p) => add(p.years, p.known, p.story, p.see?.label));
+for (const m of readFileSync("data/reach.ts", "utf8").matchAll(/(?:label: |\bt\()"([^"]+)"/g)) add(m[1]);
 const files = [...readdirSync("components").map((f) => `components/${f}`), ...readdirSync("pages").filter((f) => f.endsWith(".tsx")).map((f) => `pages/${f}`), "pages/place/[id].tsx"];
 for (const f of files) {
   const src = readFileSync(f, "utf8");
