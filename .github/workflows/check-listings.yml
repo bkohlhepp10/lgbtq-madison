@@ -1,0 +1,35 @@
+name: Check listings
+on:
+  schedule:
+    - cron: "23 14 * * 1" # Mondays
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Visit every link
+        id: check
+        run: |
+          set +e
+          node scripts/check-listings.mjs > report.md
+          code=$?
+          cat report.md
+          # 1 with a report means listings need a look. Anything else is a crash.
+          if [ $code -ne 0 ] && ! grep -q "^Checked" report.md; then exit $code; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Open or update one issue
+        if: steps.check.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Listings to check"
+          n=$(gh issue list --state open --json number,title --jq ".[] | select(.title==\"$title\") | .number" | head -1)
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file report.md; else gh issue create --title "$title" --body-file report.md; fi
