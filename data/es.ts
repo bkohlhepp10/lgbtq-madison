@@ -12,6 +12,7 @@ export const ES: Record<string, string> = {
   "The Pride crosswalk on State Street in 2022.": "El cruce del orgullo en State Street en 2022.",
   "Photo": "Foto",
   ", cropped.": ", recortada.",
+  ", used with permission.": ", usada con permiso.",
   "At Santiago Pride in Chile.": "En la Marcha del Orgullo de Santiago de Chile.",
   "Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.": "Dos jóvenes con cintas arcoíris junto a una bandera del orgullo. Uno le da un beso en la mejilla al otro, que se ríe.",
   "Bar": "Bar",

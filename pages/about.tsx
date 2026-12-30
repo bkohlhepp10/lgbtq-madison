@@ -18,7 +18,7 @@ export default function About() {
         <p>{t("There are other LGBTQ+ guides out there, but I wanted one that felt more personal to Madison and had everything in one spot. It's small and local, so when something changes I can update it quickly. It also has things I haven't seen anywhere else, like how long the bus takes from your neighborhood to free or low-cost HIV testing.")}</p>
         <figure className="photo">
           <img src="/photos/santiago-pride-kiss.jpg" width={1500} height={1006} alt={t("Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.")} />
-          <figcaption>{t("Santiago Pride, 2026.")}</figcaption>
+          <figcaption>{t("Santiago Pride, 2026.")}{" "}{t("Photo")}: Luis Lobos Robles{t(", used with permission.")}</figcaption>
         </figure>
         <h2>{t("Where listings come from")}</h2>
         <p>{n("confirmed")}{" "}{t("are confirmed.")}{" "}{t("That means a current website, calendar or news story shows the place is open.")}</p>
