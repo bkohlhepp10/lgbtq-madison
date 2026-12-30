@@ -21,7 +21,7 @@ export default function About() {
         <h2>{t("Where listings come from")}</h2>
         <p>{t("Every listing says why it's here and when it was last checked.")}</p>
         <p>{n("confirmed")}{" "}{t("are confirmed.")}{" "}{t("That means a current website, calendar or news story shows the place is open.")}</p>
-        <p>{n("listed")}{" "}{t("come from another guide.")}{" "}{t("A local magazine, newspaper or tourism site lists them. Nobody has double-checked the details yet.")}</p>
+        <p>{n("listed")}{" "}{t("come from another guide, or from the first version of this one.")}{" "}{t("A local magazine, newspaper or tourism site lists most of them. Nobody has double-checked the details yet.")}</p>
         <p>{n("pick")}{" "}{t("are my picks.")}{" "}{t("They aren't LGBTQ+ places, but they're queer friendly.")}</p>
         <h2>{t("What the labels mean")}</h2>
         <ul>

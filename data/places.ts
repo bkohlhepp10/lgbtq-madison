@@ -173,6 +173,15 @@ export const PLACES: Place[] = [
     address: "303 N Henry St", lat: 43.07485, lng: -89.38993, source: DC, checked: D,
   },
   {
+    id: "high-noon-saloon", name: "High Noon Saloon", need: "night", kind: "Music venue", tie: "welcoming", proof: "confirmed",
+    about: "Live music and dance nights on East Washington.", why: "It isn't an LGBTQ+ venue, but it hosted the queer dance party Hot Summer Gays in 2025.",
+    address: "701 E Washington Ave", lat: 43.07974, lng: -89.37676, source: { label: "Our Lives magazine", url: "https://ourliveswisconsin.com/venue/high-noon-saloon/" }, checked: "2026-12-30",
+  },
+  {
+    id: "majestic", name: "Majestic Theatre", need: "night", kind: "Music venue", tie: "welcoming", proof: "confirmed",
+    about: "Downtown concert hall on King Street.", why: "It isn't an LGBTQ+ venue, but it has drag shows sometimes, like Grateful Drag in September 2026.", source: { label: "Majestic Theatre", url: "https://majesticmadison.com/event/bertha-grateful-drag/" }, checked: "2026-12-30",
+  },
+  {
     id: "moms-bar", name: "Mom's Bar", need: "night", kind: "Bar", tie: "welcoming", proof: "pick",
     about: "I love ending my night at Mom's for show tunes after a night out.", why: PICK_WHY, checked: D,
   },
@@ -274,6 +283,11 @@ export const PLACES: Place[] = [
     address: "119 E Main St", lat: 43.07482, lng: -89.38154, source: { label: "Isthmus", url: "https://isthmus.com/events/lesbian-pop-up-bar-rigby/" }, checked: D,
   },
   {
+    id: "mother-fools", name: "Mother Fool's Coffeehouse", need: "food", kind: "Cafe", tie: "welcoming", proof: "listed",
+    about: "On Willy Street since 1994. The baked goods are vegan, and there's live music some nights.", why: "It isn't an LGBTQ+ place. It was listed as queer friendly in the first version of this guide.",
+    address: "1101 Williamson St", lat: 43.082, lng: -89.36599, phone: "608-259-1301", url: "https://motherfools.com", checked: D,
+  },
+  {
     id: "leopolds", name: "Leopold's Books Bar Caffè", need: "food", kind: "Bookstore bar", tie: "welcoming", proof: "pick",
     about: "I love to catch up with a friend at Leopold's over a specialty coffee and then browse the books. It's near campus.", why: PICK_WHY,
     address: "1301 Regent St", lat: 43.06768, lng: -89.4074, checked: D,
@@ -301,6 +315,12 @@ export const PLACES: Place[] = [
     about: "Queer artists sell their work here a few times a year. The same people run the Big Gay Prom. The location changes.",
     why: "Run for and stocked by LGBTQ+ artists.",
     url: "https://linktr.ee/thebiggaymarket", source: OL, checked: D,
+  },
+  {
+    id: "communication", name: "Communication", need: "shop", kind: "Arts space", tie: "welcoming", proof: "confirmed",
+    about: "Sober and all ages. They have shows, open mics and knit nights, and you need to wear a mask inside. Moved to Commercial Avenue in 2025.",
+    why: "Our Lives magazine called it a queer-friendly sober venue in 2019.",
+    address: "1741 Commercial Ave", lat: 43.10676, lng: -89.36205, url: "https://www.communicationmadison.com/", source: { label: "Our Lives magazine", url: "https://ourliveswisconsin.com/communication-marks-one-year-anniversary-of-queer-friendly-sober-venue-space-with-two-day-celebration/page/2/" }, checked: "2026-12-30",
   },
   {
     id: "fromagination", name: "Fromagination", need: "shop", kind: "Cheese shop", tie: "owned", proof: "listed",
@@ -334,6 +354,10 @@ export const PLACES: Place[] = [
     id: "fiddlesticks", name: "Fiddlesticks Knits", need: "shop", kind: "Yarn shop", tie: "owned", proof: "listed",
     about: "Yarn shop.", why: "Queer owned, as of 2024.",
     source: { label: "Once Upon a Journey", url: "https://onceuponajrny.com/queer-lesbian-madison/" }, checked: D,
+  },
+  {
+    id: "wildewood", name: "Wildewood", need: "shop", kind: "Plants", tie: "welcoming", proof: "listed",
+    about: "Houseplants, at Hilldale.", why: "It isn't an LGBTQ+ place. It was listed as queer friendly in the first version of this guide.", checked: D,
   },
 
   // Find my people
@@ -432,6 +456,10 @@ export const PLACES: Place[] = [
     id: "history-project", name: "Wisconsin LGBTQ History Project", need: "people", kind: "History", tie: "space", proof: "confirmed",
     about: "Keeps an archive of queer Wisconsin history and leads walking tours.",
     why: "Preserves LGBTQ+ history.", url: "https://www.wislgbthistory.com/", source: DC, checked: D,
+  },
+  {
+    id: "brittingham-park", name: "Brittingham Park", need: "people", kind: "Park", tie: "welcoming", proof: "confirmed",
+    about: "Park on Monona Bay. Good for a picnic.", why: "The MAGIC Picnic was held here for years and became Madison's Pride celebration.", source: { label: "Wisconsin Historical Society", url: "https://wisconsinhistory.org/Records/Property/HI122079" }, checked: "2026-12-30",
   },
 
   // Health
