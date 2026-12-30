@@ -43,6 +43,10 @@ export default function Events() {
       <div className="band n-shop"><div className="page"><h1>{t("What's on")}</h1></div></div>
       <div className="page">
         <p className="lead">{t("Going out tonight?")}{" "}<Link href="/plan">{t("Plan a walkable night")}</Link>{t(". Free this afternoon?")}{" "}<Link href="/tour">{t("Walk Madison's queer history")}</Link>.</p>
+        <figure className="photo narrow">
+          <img src="/photos/state-street-crosswalk-2022.jpg" width={1188} height={790} loading="lazy" alt={t("A crosswalk painted as the Progress Pride flag on State Street.")} />
+          <figcaption>{t("The Pride crosswalk on State Street in 2022.")}{" "}<a href="https://commons.wikimedia.org/wiki/File:Rainbow_Pride_Flag_Crosswalk,_State_Street,_Madison,_WI_(52734135924).jpg">{t("Photo")}: Warren LeMay</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>{t(", cropped.")}</figcaption>
+        </figure>
         <h2>{t("Live calendars")}</h2>
         <p>{t("These are kept up to date by the people who run the events.")}</p>
         <ul className="plain">

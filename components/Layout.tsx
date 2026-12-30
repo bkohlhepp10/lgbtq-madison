@@ -48,6 +48,9 @@ export default function Layout({
         <link rel="alternate" hrefLang="en" href={url("en")} />
         <link rel="alternate" hrefLang="es" href={url("es")} />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://lgbtq-madison.vercel.app/photos/state-street-crosswalk-2022-preview.jpg" />
+        <meta property="og:image:alt" content={t("A crosswalk painted as the Progress Pride flag on State Street.")} />
+        <meta name="twitter:card" content="summary_large_image" />
       </Head>
       <a className="skip" href="#main">{t("Skip to content")}</a>
       <header className="top">

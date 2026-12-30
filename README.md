@@ -43,6 +43,8 @@ Set `SHEETDB_URL` in Vercel under Settings > Environment Variables to use your o
 - Coordinates from the US Census Bureau
 - Typefaces: Anybody and Atkinson Hyperlegible
 - Each listing links to its source
+- GALVAnize march, 1989, by [James Steakley](https://commons.wikimedia.org/wiki/File:GALVAnize,_Madison,_Wisconsin_-_(01).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped
+- Pride crosswalk, 2022, by [Warren LeMay](https://commons.wikimedia.org/wiki/File:Rainbow_Pride_Flag_Crosswalk,_State_Street,_Madison,_WI_(52734135924).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), cropped. Also the link preview image
 
 ## People and Spanish
 

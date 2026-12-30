@@ -2,6 +2,12 @@
 // If you change English text anywhere, change it here too, then run
 // `npm run check:es` to see what's missing. Missing text shows in English.
 export const ES: Record<string, string> = {
+  "Marchers fill State Street behind a black banner that says GALVAnize, Madison, Wisconsin. The Capitol dome is behind them.": "La marcha llena State Street detrás de un lienzo negro que dice GALVAnize, Madison, Wisconsin. Al fondo se ve la cúpula del Capitolio.",
+  "The GALVAnize march on State Street, May 6, 1989.": "La marcha GALVAnize en State Street, 6 de mayo de 1989.",
+  "A crosswalk painted as the Progress Pride flag on State Street.": "Un cruce peatonal pintado con la bandera del orgullo Progress en State Street.",
+  "The Pride crosswalk on State Street in 2022.": "El cruce del orgullo en State Street en 2022.",
+  "Photo": "Foto",
+  ", cropped.": ", recortada.",
   "At Santiago Pride in Chile.": "En la Marcha del Orgullo de Santiago de Chile.",
   "Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.": "Dos jóvenes con cintas arcoíris junto a una bandera del orgullo. Uno le da un beso en la mejilla al otro, que se ríe.",
   "Bar": "Bar",

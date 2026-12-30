@@ -71,6 +71,10 @@ export default function History() {
             <p className="key"><i style={{ background: "#FFCB2E" }} />{" "}{t("opened this year")}{" "}<i style={{ background: "#C8202F" }} />{" "}{t("open")}{" "}<i style={{ background: "#4A5B78" }} />{" "}{t("last year open")}</p>
           </div>
         </div>
+        <figure className="photo narrow">
+          <img src="/photos/galvanize-1989.jpg" width={1337} height={893} loading="lazy" alt={t("Marchers fill State Street behind a black banner that says GALVAnize, Madison, Wisconsin. The Capitol dome is behind them.")} />
+          <figcaption>{t("The GALVAnize march on State Street, May 6, 1989.")}{" "}<a href="https://commons.wikimedia.org/wiki/File:GALVAnize,_Madison,_Wisconsin_-_(01).jpg">{t("Photo")}: James Steakley</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>{t(", cropped.")}</figcaption>
+        </figure>
         <h2>{t("About this history")}</h2>
         <p>{t("This is mostly bars because bars were often the only public place to meet, and they left records. A lot of the early ones weren't gay bars the way people mean it now. Gay people went there, sometimes quietly.")}</p>
         <p>{t("House parties, campus groups and coffeehouses aren't on the map, and some dates are approximate. If you remember something that's missing,")}{" "}<Link href="/suggest">{t("send it in")}</Link>.</p>

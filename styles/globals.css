@@ -284,3 +284,5 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .photo figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.45rem; }
 .photo .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
 .photo .pair img { height: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.photo.narrow { max-width: 48rem; margin-top: 1.75rem; }
+.photo figcaption a { text-decoration: underline; text-underline-offset: 3px; }
