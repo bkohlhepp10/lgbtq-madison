@@ -272,3 +272,6 @@ fieldset.chips legend { font-weight: 700; margin-bottom: 0.5rem; padding: 0; flo
 .gap-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; border-bottom: 1px solid var(--soft); break-inside: avoid; }
 .gap-list li span:last-child:not(:first-child) { white-space: nowrap; }
 @media (max-width: 600px) { .gap-map .map { height: 26rem; } }
+.bus-link { margin: 1.25rem 0; }
+.bus-link .solid { display: inline-block; background: var(--ink); color: #fff; font-weight: 700; padding: 0.7rem 1.1rem; text-decoration: none; }
+.bus-link .solid:hover { text-decoration: underline; }

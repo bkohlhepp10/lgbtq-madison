@@ -79,6 +79,8 @@ export default function CarePage() {
       <div className="page wide">
         <p className="notice"><strong>{t("Exposed to HIV in the last 72 hours?")}</strong> {t("Medicine called PEP can prevent it, and sooner is better. Go to an emergency room or urgent care now.")}</p>
 
+        <p className="bus-link"><Link className="solid" href="/gaps">{t("See how long the bus takes from your neighborhood")}</Link></p>
+
         <fieldset className="chips">
           <legend>{t("What do you need?")}</legend>
           {CARE_NEEDS.map((n) => <button key={n.id} className="chip" aria-pressed={need === n.id} onClick={() => { setNeed(n.id); setSel(null); }}>{t(n.label)}</button>)}
@@ -105,9 +107,6 @@ export default function CarePage() {
             <PlaceMap places={pins} selected={sel} onSelect={(id) => { setSel(id); document.getElementById(`c-${id}`)?.scrollIntoView({ block: "center" }); }} me={null} fit />
           </div>
         </div>
-
-        <h2>{t("How far is it by bus?")}</h2>
-        <p>{t("We worked out the bus trip to free or low-cost HIV testing from every Madison neighborhood.")} <Link href="/gaps">{t("See the map")}</Link>.</p>
 
         <h2>{t("About this list")}</h2>
         <p>{t("These answers come from clinic and health department websites. We haven't called to check them.")}</p>

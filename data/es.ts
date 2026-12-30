@@ -868,4 +868,5 @@ export const ES: Record<string, string> = {
   "Metro Transit timetables, December 6, 2026": "Horarios de Metro Transit, 6 de diciembre de 2026",
   "City of Madison open data": "Datos abiertos de la Ciudad de Madison",
   "Clinic details come from the sources on our Get care page.": "Los datos de las clínicas vienen de las fuentes de nuestra página Buscar atención.",
+  "See how long the bus takes from your neighborhood": "Mira cuánto tarda el autobús desde tu vecindario",
 };
