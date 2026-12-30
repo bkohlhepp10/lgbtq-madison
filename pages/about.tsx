@@ -13,8 +13,7 @@ export default function About() {
       <div className="band n-people"><div className="page"><h1>{t("About")}</h1></div></div>
       <div className="page prose">
         <h2>{t("Who makes it")}</h2>
-        <p>{t("I'm Bennett Kohlhepp, a senior at UW–Madison. For two summers at camp I was the counselor for the gender-expansive cabin, for kids who didn't feel comfortable in a boys' or girls' cabin. It felt like giving them a space I didn't have. In 2026 I volunteered at Santiago Pride in Chile and was part of one of the floats.")}</p>
-        <p>{t("There are other LGBTQ+ guides out there, but I wanted one that felt more personal to Madison and had everything in one spot. It's small and local, so when something changes I can update it quickly. It also has things I haven't seen anywhere else, like how long the bus takes from your neighborhood to free or low-cost HIV testing.")}</p>
+        <p>{t("I'm Bennett Kohlhepp, a gay senior at UW–Madison.")}{" "}{t("There are other LGBTQ+ guides out there, but I wanted one that felt more personal to Madison and had everything in one spot. It's small and local, so when something changes I can update it quickly. It also has things I haven't seen anywhere else, like how long the bus takes from your neighborhood to free or low-cost HIV testing.")}</p>
         <figure className="photo">
           <img src="/photos/santiago-pride-kiss.jpg" width={1500} height={1006} alt={t("Two young men in rainbow headbands beside a Pride flag. One kisses the other on the cheek, and he laughs.")} />
           <figcaption>{t("Santiago Pride, 2026.")}{" "}{t("Photo")}: Luis Lobos Robles{t(", used with permission.")}</figcaption>

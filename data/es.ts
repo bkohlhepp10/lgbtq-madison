@@ -3,7 +3,7 @@
 // `npm run check:es` to see what's missing. Missing text shows in English.
 export const ES: Record<string, string> = {
   "About | Out in Madison": "Acerca de | Out in Madison",
-  "I'm Bennett Kohlhepp, a senior at UW–Madison. For two summers at camp I was the counselor for the gender-expansive cabin, for kids who didn't feel comfortable in a boys' or girls' cabin. It felt like giving them a space I didn't have. In 2026 I volunteered at Santiago Pride in Chile and was part of one of the floats.": "Soy Bennett Kohlhepp y estoy en mi último año en UW–Madison. Durante dos veranos en un campamento fui el consejero de la cabaña de género expansivo, para niños que no se sentían cómodos en una cabaña de niños o de niñas. Sentí que les daba un espacio que yo no tuve. En 2026 fui voluntario en la Marcha del Orgullo de Santiago de Chile y fui parte de uno de los carros.",
+  "I'm Bennett Kohlhepp, a gay senior at UW–Madison.": "Soy Bennett Kohlhepp, soy gay y estoy en mi último año en UW–Madison.",
   "There are other LGBTQ+ guides out there, but I wanted one that felt more personal to Madison and had everything in one spot. It's small and local, so when something changes I can update it quickly. It also has things I haven't seen anywhere else, like how long the bus takes from your neighborhood to free or low-cost HIV testing.": "Hay otras guías LGBTQ+, pero yo quería una que se sintiera más propia de Madison y que tuviera todo en un solo lugar. Es chica y local, así que cuando algo cambia puedo actualizarla rápido. También tiene cosas que no he visto en otra parte, como cuánto tarda el bus desde tu barrio hasta un test de VIH gratis o de bajo costo.",
   "Santiago Pride, 2026.": "Marcha del Orgullo de Santiago, 2026.",
   "The code is": "El código está",
